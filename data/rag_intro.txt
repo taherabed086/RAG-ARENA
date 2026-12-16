@@ -1,0 +1,7 @@
+Retrieval-Augmented Generation (RAG) is a technique that gives a large language model access to external documents at question time. Instead of relying only on what the model memorized during training, the system first retrieves relevant passages and then asks the model to answer using those passages.
+
+A RAG pipeline has two phases. The indexing phase loads documents, splits them into chunks, turns each chunk into a vector, and stores the vectors in an index. The query phase turns the user's question into a vector, finds the most similar chunks, and puts them into the prompt.
+
+Chunking matters. Chunks that are too large dilute the meaning and waste the context window. Chunks that are too small lose context. A common starting point is 300 to 800 characters with some overlap between neighbouring chunks.
+
+RAG reduces hallucinations because the model can cite its sources. It also lets you update knowledge by re-indexing documents instead of retraining the model.
