@@ -6,7 +6,9 @@ Work on one at a time, run the file, and check the printed output.
 
 Run:  python step1_naive_rag.py "What are the two phases of a RAG pipeline?"
 """
+import json
 import sys
+import urllib.request
 from pathlib import Path
 
 DATA_DIR = Path(__file__).parent / "data"
@@ -22,8 +24,11 @@ TOP_K = 3            # how many chunks we give to the LLM
 # Hint: folder.glob("*.txt") and path.read_text(encoding="utf-8")
 # ---------------------------------------------------------------------
 def load_documents(folder: Path) -> list[dict]:
-    # TODO
-    return []
+    docs = []
+    for path in sorted(folder.glob("*.txt")):
+        text = path.read_text(encoding="utf-8")
+        docs.append({"source": path.name, "text": text})
+    return docs
 
 
 # ---------------------------------------------------------------------
@@ -33,8 +38,13 @@ def load_documents(folder: Path) -> list[dict]:
 # Example with size=10, overlap=3: chunk 1 = text[0:10], chunk 2 = text[7:17], ...
 # ---------------------------------------------------------------------
 def chunk_text(text: str, size: int, overlap: int) -> list[str]:
-    # TODO
-    return []
+    chunks = []
+    step = size - overlap
+    for start in range(0, len(text), step):
+        chunks.append(text[start:start + size])
+        if start + size >= len(text):
+            break
+    return chunks
 
 
 # Already done for you: uses your chunk_text on every document.
@@ -54,8 +64,14 @@ def chunk_documents(docs: list[dict]) -> list[dict]:
 # Hint: set(question.lower().split()) & set(chunk["text"].lower().split())
 # ---------------------------------------------------------------------
 def retrieve(question: str, chunks: list[dict], k: int = TOP_K) -> list[dict]:
-    # TODO
-    return []
+    q_words = set(question.lower().split())
+    scored = []
+    for chunk in chunks:
+        c_words = set(chunk["text"].lower().split())
+        score = len(q_words & c_words)
+        scored.append({**chunk, "score": score})
+    scored.sort(key=lambda c: c["score"], reverse=True)
+    return scored[:k]
 
 
 # ---------------------------------------------------------------------
@@ -67,8 +83,32 @@ def retrieve(question: str, chunks: list[dict], k: int = TOP_K) -> list[dict]:
 #   - the question
 # ---------------------------------------------------------------------
 def build_prompt(question: str, hits: list[dict]) -> str:
-    # TODO
-    return ""
+    instruction = (
+        "Answer the question using ONLY the context below.\n"
+        "Cite the sources you use like [1], [2].\n"
+        "If the answer is not in the context, say \"I don't know\"."
+    )
+    context_lines = []
+    for i, hit in enumerate(hits, start=1):
+        context_lines.append(f"[{i}] (source: {hit['source']})\n{hit['text']}")
+    context = "\n\n".join(context_lines)
+    return f"{instruction}\n\nContext:\n{context}\n\nQuestion: {question}\nAnswer:"
+
+
+# ---------------------------------------------------------------------
+# STEP 1b: GENERATE
+# Send the prompt to a local LLM running in Ollama and return its answer.
+# ---------------------------------------------------------------------
+def generate(prompt: str, model: str = "qwen2.5:7b") -> str:
+    payload = {"model": model, "prompt": prompt, "stream": False}
+    request = urllib.request.Request(
+        "http://localhost:11434/api/generate",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+    )
+    with urllib.request.urlopen(request) as response:
+        result = json.loads(response.read().decode("utf-8"))
+    return result["response"]
 
 
 def main():
@@ -84,8 +124,10 @@ def main():
     for h in hits:
         print(f"score={h['score']}  {h['source']}#{h['chunk_id']}: {h['text'][:80]!r}...")
 
-    print("\n=== PROMPT ===\n" + build_prompt(question, hits))
-    # Step 1b (later): send this prompt to a real LLM.
+    prompt = build_prompt(question, hits)
+    print("\n=== PROMPT ===\n" + prompt)
+
+    print("\n=== ANSWER ===\n" + generate(prompt))
 
 
 if __name__ == "__main__":

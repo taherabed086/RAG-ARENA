@@ -50,10 +50,19 @@ Each step adds one technique, and from Step 4 onward every step is scored with t
 Data: start with the small files in `data/`, then use a public dataset with ready questions and answers (e.g. SQuAD or SciFact) for evaluation, and let users upload their own PDFs in the demo.
 
 ## Current status
-- [ ] Step 1 — TASK 1 `load_documents`
-- [ ] Step 1 — TASK 2 `chunk_text`
-- [ ] Step 1 — TASK 3 `retrieve`
-- [ ] Step 1 — TASK 4 `build_prompt`
-- [ ] Step 1b — connect to Ollama
+- [x] Step 1 — TASK 1 `load_documents`
+- [x] Step 1 — TASK 2 `chunk_text`
+- [x] Step 1 — TASK 3 `retrieve`
+- [x] Step 1 — TASK 4 `build_prompt`
+- [x] Step 1b — connect to Ollama
+- [x] Step 2 — `embed` (sentence-transformers, multilingual-e5-small)
+- [x] Step 2 — cosine similarity
+- [x] Step 2 — `retrieve` by meaning + compare with Step 1
+- [x] Step 3 — `load_pdfs` (pypdf, page metadata, NFKC for Arabic)
+- [x] Step 3 — `chunk_pages` (per-page chunks, stable ids like `file.pdf-p7-c2`)
+- [x] Step 3 — `build_index` (Chroma PersistentClient in `chroma_db/`, cosine, skip if already built)
+- [x] Step 3 — `retrieve` from Chroma (score = 1 - distance)
+- [x] Step 3 — `build_prompt` with `[file.pdf, p.N]` citations + Ollama answer
+- [ ] Step 3 — reorganise code into `src/rag_arena/`
 
 Update this checklist as steps are finished.
