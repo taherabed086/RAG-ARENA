@@ -63,6 +63,6 @@ Data: start with the small files in `data/`, then use a public dataset with read
 - [x] Step 3 — `build_index` (Chroma PersistentClient in `chroma_db/`, cosine, skip if already built)
 - [x] Step 3 — `retrieve` from Chroma (score = 1 - distance)
 - [x] Step 3 — `build_prompt` with `[file.pdf, p.N]` citations + Ollama answer
-- [ ] Step 3 — reorganise code into `src/rag_arena/`
+- [x] Step 3 — reorganise code into `src/rag_arena/` (`answer` in `pipeline.py`, installed with `pip install -e .`)
 
 Update this checklist as steps are finished.

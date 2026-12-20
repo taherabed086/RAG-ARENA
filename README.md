@@ -27,6 +27,7 @@ Every new term is explained when we reach its step. No need to understand step 5
 python -m venv .venv
 # Windows: .venv\Scripts\activate     Mac/Linux: source .venv/bin/activate
 pip install -r requirements.txt
+pip install -e .
 ```
 
 ## Step 1: run
