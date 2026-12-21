@@ -1,0 +1,72 @@
+[
+  {
+    "question": "What was the first AI program?",
+    "answer": "Logic Theorist",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 24}
+    ]
+  },
+  {
+    "question": "من صاغ مصطلح الذكاء الاصطناعي وفي أي سنة؟",
+    "answer": "جون مكارثي، سنة 1955",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 1},
+      {"source": "Artificial_intelligenceAR.pdf", "page": 2}
+    ]
+  },
+  {
+    "question": "Which law says that the number of transistors on a chip doubles about every year and a half?",
+    "answer": "Moore's law",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 9}
+    ]
+  },
+  {
+    "question": "Which country hosted the first worldwide meeting about AI safety, and when?",
+    "answer": "The United Kingdom, in November 2023",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 22},
+      {"source": "Artificial_intelligence.pdf", "page": 23}
+    ]
+  },
+  {
+    "question": "When did the EU's AI law take effect?",
+    "answer": "1 August 2024",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 23},
+      {"source": "Artificial_intelligenceAR.pdf", "page": 17}
+    ]
+  },
+  {
+    "question": "ما اسم الحاسوب الذي تغلب على بطل العالم في الشطرنج، وفي أي سنة؟",
+    "answer": "ديب بلو، سنة 1997",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 3},
+      {"source": "Artificial_intelligence.pdf", "page": 10}
+    ]
+  },
+  {
+    "question": "من أول من تولى وزارة الذكاء الاصطناعي في الإمارات؟",
+    "answer": "عمر سلطان العلماء",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 18}
+    ]
+  },
+  {
+    "question": "ما النموذج الذي فاز بمسابقة تصنيف الصور سنة 2012؟",
+    "answer": "أليكس نت (AlexNet)",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 3}
+    ]
+  },
+  {
+    "question": "How much does a ChatGPT Plus subscription cost per month?",
+    "answer": "I don't know",
+    "sources": []
+  },
+  {
+    "question": "كم عدد موظفي شركة OpenAI؟",
+    "answer": "I don't know",
+    "sources": []
+  }
+]

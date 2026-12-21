@@ -64,3 +64,15 @@ def retrieve(question: str, collection: chromadb.Collection, k: int = TOP_K) -> 
             "score": 1 - distance,
         })
     return hits
+
+
+def retrieve_keyword(question: str, chunks: list[dict], k: int = TOP_K) -> list[dict]:
+    """Return the k chunks sharing the most words with `question`, best first.
+
+    This is the Step 1 baseline: exact words only, no meaning.
+    """
+    q_words = set(question.lower().split())
+    scored = [
+        {**c, "score": len(q_words & set(c["text"].lower().split()))} for c in chunks
+    ]
+    return sorted(scored, key=lambda c: c["score"], reverse=True)[:k]

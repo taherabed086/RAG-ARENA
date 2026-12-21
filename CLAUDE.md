@@ -64,5 +64,6 @@ Data: start with the small files in `data/`, then use a public dataset with read
 - [x] Step 3 — `retrieve` from Chroma (score = 1 - distance)
 - [x] Step 3 — `build_prompt` with `[file.pdf, p.N]` citations + Ollama answer
 - [x] Step 3 — reorganise code into `src/rag_arena/` (`answer` in `pipeline.py`, installed with `pip install -e .`)
+- [x] Step 4 — first 10 questions in `eval/test_set.json` (8 answerable + 2 unanswerable; grow to ~50 later)
 
 Update this checklist as steps are finished.
