@@ -1,5 +1,6 @@
 [
   {
+    "type": "easy",
     "question": "What was the first AI program?",
     "answer": "Logic Theorist",
     "sources": [
@@ -7,6 +8,7 @@
     ]
   },
   {
+    "type": "easy",
     "question": "من صاغ مصطلح الذكاء الاصطناعي وفي أي سنة؟",
     "answer": "جون مكارثي، سنة 1955",
     "sources": [
@@ -15,6 +17,7 @@
     ]
   },
   {
+    "type": "easy",
     "question": "Which law says that the number of transistors on a chip doubles about every year and a half?",
     "answer": "Moore's law",
     "sources": [
@@ -22,6 +25,7 @@
     ]
   },
   {
+    "type": "easy",
     "question": "Which country hosted the first worldwide meeting about AI safety, and when?",
     "answer": "The United Kingdom, in November 2023",
     "sources": [
@@ -30,6 +34,7 @@
     ]
   },
   {
+    "type": "easy",
     "question": "When did the EU's AI law take effect?",
     "answer": "1 August 2024",
     "sources": [
@@ -38,6 +43,7 @@
     ]
   },
   {
+    "type": "easy",
     "question": "ما اسم الحاسوب الذي تغلب على بطل العالم في الشطرنج، وفي أي سنة؟",
     "answer": "ديب بلو، سنة 1997",
     "sources": [
@@ -46,6 +52,7 @@
     ]
   },
   {
+    "type": "easy",
     "question": "من أول من تولى وزارة الذكاء الاصطناعي في الإمارات؟",
     "answer": "عمر سلطان العلماء",
     "sources": [
@@ -53,6 +60,7 @@
     ]
   },
   {
+    "type": "easy",
     "question": "ما النموذج الذي فاز بمسابقة تصنيف الصور سنة 2012؟",
     "answer": "أليكس نت (AlexNet)",
     "sources": [
@@ -60,12 +68,115 @@
     ]
   },
   {
+    "type": "unanswerable",
     "question": "How much does a ChatGPT Plus subscription cost per month?",
     "answer": "I don't know",
     "sources": []
   },
   {
+    "type": "unanswerable",
     "question": "كم عدد موظفي شركة OpenAI؟",
+    "answer": "I don't know",
+    "sources": []
+  },
+  {
+    "type": "cross_lingual",
+    "question": "كم نسبة الصينيين الذين يرون أن فوائد منتجات الذكاء الاصطناعي أكبر من عيوبها؟",
+    "answer": "78%",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 23}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "ماذا كان اسم Copilot Search من مايكروسوفت عند إطلاقه؟",
+    "answer": "Bing Chat",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 12}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "من ابتكر كلمة روبوت، وفي أي عمل؟",
+    "answer": "Karel Čapek، في مسرحية R.U.R. سنة 1921",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 30}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "Who was the first minister for artificial intelligence in the UAE?",
+    "answer": "Omar Sultan Al Olama",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 18}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "Which piece of music was composed with the help of a computer at the University of Illinois in 1957?",
+    "answer": "Illiac Suite",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 8}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "How often did commercial systems misjudge the gender of dark-skinned women in the 2018 study?",
+    "answer": "Up to 34.7% of the time",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 16}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "How many chess positions could Deep Blue evaluate per second?",
+    "answer": "About 200 million",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 3}
+    ]
+  },
+  {
+    "type": "vague",
+    "question": "why did the money for AI dry up in the 70s?",
+    "answer": "The U.S. and British governments cut funding in 1974 after criticism by James Lighthill and pressure from the U.S. Congress",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 24},
+      {"source": "Artificial_intelligenceAR.pdf", "page": 3}
+    ]
+  },
+  {
+    "type": "vague",
+    "question": "مين من ديب مايند أخذ نوبل الكيمياء؟",
+    "answer": "ديميس هاسابيس وجون جمبر",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 4}
+    ]
+  },
+  {
+    "type": "detail",
+    "question": "How many experts sit on the UN scientific panel on AI?",
+    "answer": "40",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 23}
+    ]
+  },
+  {
+    "type": "detail",
+    "question": "How much money does McKinsey expect to go into US AI infrastructure by 2030?",
+    "answer": "$2.7 trillion",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 14}
+    ]
+  },
+  {
+    "type": "unanswerable",
+    "question": "How many people attended the 1956 Dartmouth workshop?",
+    "answer": "I don't know",
+    "sources": []
+  },
+  {
+    "type": "unanswerable",
+    "question": "متى توفي جون مكارثي؟",
     "answer": "I don't know",
     "sources": []
   }

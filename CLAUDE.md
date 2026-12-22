@@ -65,5 +65,11 @@ Data: start with the small files in `data/`, then use a public dataset with read
 - [x] Step 3 — `build_prompt` with `[file.pdf, p.N]` citations + Ollama answer
 - [x] Step 3 — reorganise code into `src/rag_arena/` (`answer` in `pipeline.py`, installed with `pip install -e .`)
 - [x] Step 4 — first 10 questions in `eval/test_set.json` (8 answerable + 2 unanswerable; grow to ~50 later)
+- [x] Step 4 — retrieval metrics in `eval/run_eval.py` (Hit rate@k, MRR, latency, hits per question type); test set grown to 23
+- [x] Step 4 — judges in `eval/judge.py`: `judge_correctness`, `judge_faithfulness` (LLM-as-a-judge), `says_idk` (rule-based)
+- [x] Step 4 — `grade_answer` + `answer_metrics` in `run_eval.py` (correct, faithful, IDK on unanswerable / answerable)
+- [ ] Step 4 — save results per technique in `eval/results/<technique>.json`
+- [ ] Step 4 — judge validation (compare ~20 judge verdicts with my own; decide on jury / bigger judge)
+- [ ] Step 4 — grow test set to ~50 questions
 
 Update this checklist as steps are finished.
