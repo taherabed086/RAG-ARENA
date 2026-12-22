@@ -9,13 +9,13 @@
     "llm_model": "qwen2.5:7b"
   },
   "summary": {
-    "hit_rate": 0.42105263157894735,
-    "mrr": 0.3333333333333333,
-    "ms_per_question": 13.617315789145467,
-    "correct": 0.3684210526315789,
-    "faithful": 0.8260869565217391,
+    "hit_rate": 0.425,
+    "mrr": 0.36666666666666664,
+    "ms_per_question": 6.52555000015127,
+    "correct": 0.375,
+    "faithful": 0.78,
     "idk_unanswerable": 1.0,
-    "idk_answerable": 0.631578947368421
+    "idk_answerable": 0.6
   },
   "questions": [
     {
@@ -241,6 +241,270 @@
       "expected": "I don't know",
       "rank": null,
       "answer": "I don't know [Artificial_intelligenceAR.pdf, p.2].",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "من فاز بجائزة نوبل في الفيزياء سنة 2024 عن أعمالهما في الشبكات العصبية؟",
+      "type": "easy",
+      "expected": "جون هوبفيلد وجيفري هينتون",
+      "rank": 1,
+      "answer": " gevrey هينتون  وجون هوبفيلد فازا بجائزة نوبل في الفيزياء سنة 2024 عن اكتشافاتهما واختراعاتهما التأسيسية التي مكّنت من التعلّm الآلي بالشبكات العصبية الاصطناعية [Artificial_intelligenceAR.pdf, p.4].",
+      "idk": false,
+      "faithful": false,
+      "correct": true
+    },
+    {
+      "question": "Which program beat Go champion Lee Sedol in March 2016?",
+      "type": "easy",
+      "expected": "AlphaGo",
+      "rank": 1,
+      "answer": "AlphaGo, developed by DeepMind, beat the Go champion Lee Sedol in March 2016. [Artificial_intelligence.pdf, p.10]",
+      "idk": false,
+      "faithful": false,
+      "correct": true
+    },
+    {
+      "question": "What is the trend called that says GPUs improve even faster than Moore's law?",
+      "type": "easy",
+      "expected": "Huang's law, named after Nvidia CEO Jensen Huang",
+      "rank": 1,
+      "answer": "The trend called Huang's law, named after Nvidia co-founder and CEO Jensen Huang, refers to the observation that improvements in GPUs have been even faster than the rate described by Moore's law. [Artificial_intelligence.pdf, p.9]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "What was the name of the first mobile robot that could reason about and plan its own actions?",
+      "type": "cross_lingual",
+      "expected": "Shakey, developed at the Stanford Research Institute between 1966 and 1972",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.1] and [Artificial_intelligence.pdf, p.16] and [Artificial_intelligence.pdf, p.19] do not contain information about the first mobile robot that could reason about and plan its own actions.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "By what score did AlphaGo Zero beat the earlier version of AlphaGo?",
+      "type": "cross_lingual",
+      "expected": "100 games to 0",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.3]",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "How many parameters did GPT-3 have?",
+      "type": "cross_lingual",
+      "expected": "About 175 billion",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.25]",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "How many of the six problems did Gemini solve at the 2025 International Mathematical Olympiad?",
+      "type": "cross_lingual",
+      "expected": "Five of the six",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.11] mentions that Gemini Deep Think achieved gold medal results but does not specify how many out of six problems it solved.",
+      "idk": true,
+      "faithful": false,
+      "correct": false
+    },
+    {
+      "question": "In which city was the 2016 Go match between AlphaGo and Lee Sedol held?",
+      "type": "cross_lingual",
+      "expected": "Seoul",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.10] does not provide the location of the 2016 Go match between AlphaGo and Lee Sedol.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "What top-5 error rate did AlexNet reach in the 2012 ImageNet competition?",
+      "type": "cross_lingual",
+      "expected": "About 15%, against 26% for the runner-up",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.25] discusses the adoption and success of deep learning but does not provide information about AlexNet's error rate in the 2012 ImageNet competition.",
+      "idk": true,
+      "faithful": false,
+      "correct": false
+    },
+    {
+      "question": "ما اسم نظام آي بي إم الذي هزم بطلي برنامج Jeopardy! سنة 2011؟",
+      "type": "cross_lingual",
+      "expected": "Watson",
+      "rank": null,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.3]. The provided context does not contain information about a system that won on Jeopardy! in 2011.",
+      "idk": true,
+      "faithful": false,
+      "correct": false
+    },
+    {
+      "question": "من هو أفضل لاعب غو في العالم الذي هزمه AlphaGo سنة 2017؟",
+      "type": "cross_lingual",
+      "expected": "Ke Jie",
+      "rank": null,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4]",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "why did AI crash again in the late 80s?",
+      "type": "vague",
+      "expected": "The Lisp Machine market collapsed in 1987, which started a second, longer AI winter",
+      "rank": 3,
+      "answer": "AI crashed again in the late 80s due to the collapse of the Lisp Machine market in 1987. [Artificial_intelligence.pdf, p.24]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "what's this AI winter thing people talk about?",
+      "type": "vague",
+      "expected": "A period when it was difficult to get funding for AI projects",
+      "rank": null,
+      "answer": "I don't know [Artificial_intelligence.pdf, p.15][Artificial_intelligence.pdf, p.16][Artificial_intelligence.pdf, p.19]",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "who were the dartmouth guys that ran AI research for decades?",
+      "type": "vague",
+      "expected": "John McCarthy, Marvin Minsky, Allen Newell and Herbert Simon",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.1] does not contain information about the Dartmouth guys who ran AI research for decades.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "مين اللي قال إن الآلات بتقدر تسوي أي شغل يسويه الإنسان خلال عشرين سنة؟",
+      "type": "vague",
+      "expected": "هربرت سيمون، سنة 1965",
+      "rank": 1,
+      "answer": "هربرت سيمون说过，在二十年内，机器将能够完成人类能做的一切工作[Artificial_intelligenceAR.pdf, p.3].",
+      "idk": false,
+      "faithful": false,
+      "correct": true
+    },
+    {
+      "question": "what brought AI back to life in the early 80s?",
+      "type": "vague",
+      "expected": "The commercial success of expert systems",
+      "rank": null,
+      "answer": "I don't know. The provided context does not contain information about what brought AI back to life in the early 80s.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "How big was the AI market by 1985?",
+      "type": "detail",
+      "expected": "Over a billion dollars",
+      "rank": 1,
+      "answer": "By 1985, the market for AI had reached over a billion dollars. [Artificial_intelligence.pdf, p.24]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "How many AI tech companies agreed to safety commitments at the AI Seoul Summit in May 2024?",
+      "type": "detail",
+      "expected": "16",
+      "rank": 1,
+      "answer": "16 global AI tech companies agreed to safety commitments at the AI Seoul Summit in May 2024. [Artificial_intelligence.pdf, p.22]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "On what exact date did Deep Blue beat Garry Kasparov?",
+      "type": "detail",
+      "expected": "11 May 1997",
+      "rank": 1,
+      "answer": "On 11 May 1997, Deep Blue became the first computer chess-playing system to beat a reigning world chess champion, Garry Kasparov. [Artificial_intelligence.pdf, p.10]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "How many users did ChatGPT gain in its first two months?",
+      "type": "detail",
+      "expected": "Over 100 million",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.10] [Artificial_intelligence.pdf, p.3] [Artificial_intelligence.pdf, p.16] contain information about AI, machine learning, and notable AI achievements but do not provide data on the number of users ChatGPT gained in its first two months.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "متى أعلنت مايكروسوفت عن استثمارها متعدد السنوات بمليارات الدولارات في أوبن إيه آي؟",
+      "type": "detail",
+      "expected": "يناير 2023",
+      "rank": 1,
+      "answer": "我没有找到直接回答这个问题的具体年份，但是根据文档内容，可以推断出相关信息。文档提到“2023年，微软宣布将进行一项多年、数十亿美元的投资于开放人工智能（Open AI）”[Artificial_intelligenceAR.pdf, p.4]。因此，答案可能是2023年，但文档中没有明确给出具体日期。\n\n根据文档内容，更准确的答案应为：2023年，微软宣布将进行一项多年、数十亿美元的投资于开放人工智能（Open AI）[Artificial_intelligenceAR.pdf, p.4]。",
+      "idk": false,
+      "faithful": false,
+      "correct": false
+    },
+    {
+      "question": "How much did Google pay to acquire DeepMind?",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.3] and [Artificial_intelligence.pdf, p.20] do not provide information about the amount Google paid to acquire DeepMind.",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "What programming language was AlphaGo written in?",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know.",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "How old was Geoffrey Hinton when he received the Nobel Prize?",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.16]",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "كم سعر سهم شركة إنفيديا اليوم؟",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. The provided context does not contain any information about Nvidia stock prices.",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "كم كانت القيمة المالية لجائزة نوبل في الكيمياء سنة 2024؟",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.1].",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "How many people work at Google DeepMind?",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.1] does not provide the number of people working at Google DeepMind.",
       "idk": true,
       "faithful": true
     }

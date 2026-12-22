@@ -69,7 +69,8 @@ Data: start with the small files in `data/`, then use a public dataset with read
 - [x] Step 4 — judges in `eval/judge.py`: `judge_correctness`, `judge_faithfulness` (LLM-as-a-judge), `says_idk` (rule-based)
 - [x] Step 4 — `grade_answer` + `answer_metrics` in `run_eval.py` (correct, faithful, IDK on unanswerable / answerable)
 - [x] Step 4 — `save_results`: scores, config and per-question grades in `eval/results/<technique>.json`
-- [ ] Step 4 — judge validation (compare ~20 judge verdicts with my own; decide on jury / bigger judge)
-- [ ] Step 4 — grow test set to ~50 questions
+- [x] Step 4 — judge validation: I agreed with 19/19 correctness verdicts, so no jury / bigger judge for now (faithfulness not validated yet)
+- [x] Step 4 — test set grown to 50 (11 easy, 15 cross_lingual, 7 vague, 7 detail, 10 unanswerable). Baseline: embeddings 65% hit, 50% correct; keyword 42% hit, 38% correct
+- Known issues found by eval: cross_lingual retrieval is weak (2/15 hits); pypdf extracts Arabic lines in the wrong word order
 
 Update this checklist as steps are finished.

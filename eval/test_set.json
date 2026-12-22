@@ -179,5 +179,218 @@
     "question": "متى توفي جون مكارثي؟",
     "answer": "I don't know",
     "sources": []
+  },
+  {
+    "type": "easy",
+    "question": "من فاز بجائزة نوبل في الفيزياء سنة 2024 عن أعمالهما في الشبكات العصبية؟",
+    "answer": "جون هوبفيلد وجيفري هينتون",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 4}
+    ]
+  },
+  {
+    "type": "easy",
+    "question": "Which program beat Go champion Lee Sedol in March 2016?",
+    "answer": "AlphaGo",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 10},
+      {"source": "Artificial_intelligenceAR.pdf", "page": 4}
+    ]
+  },
+  {
+    "type": "easy",
+    "question": "What is the trend called that says GPUs improve even faster than Moore's law?",
+    "answer": "Huang's law, named after Nvidia CEO Jensen Huang",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 9}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "What was the name of the first mobile robot that could reason about and plan its own actions?",
+    "answer": "Shakey, developed at the Stanford Research Institute between 1966 and 1972",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 6}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "By what score did AlphaGo Zero beat the earlier version of AlphaGo?",
+    "answer": "100 games to 0",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 4}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "How many parameters did GPT-3 have?",
+    "answer": "About 175 billion",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 4}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "How many of the six problems did Gemini solve at the 2025 International Mathematical Olympiad?",
+    "answer": "Five of the six",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 5}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "In which city was the 2016 Go match between AlphaGo and Lee Sedol held?",
+    "answer": "Seoul",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 4}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "What top-5 error rate did AlexNet reach in the 2012 ImageNet competition?",
+    "answer": "About 15%, against 26% for the runner-up",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 3}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "ما اسم نظام آي بي إم الذي هزم بطلي برنامج Jeopardy! سنة 2011؟",
+    "answer": "Watson",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 10}
+    ]
+  },
+  {
+    "type": "cross_lingual",
+    "question": "من هو أفضل لاعب غو في العالم الذي هزمه AlphaGo سنة 2017؟",
+    "answer": "Ke Jie",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 10}
+    ]
+  },
+  {
+    "type": "vague",
+    "question": "why did AI crash again in the late 80s?",
+    "answer": "The Lisp Machine market collapsed in 1987, which started a second, longer AI winter",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 24},
+      {"source": "Artificial_intelligenceAR.pdf", "page": 3}
+    ]
+  },
+  {
+    "type": "vague",
+    "question": "what's this AI winter thing people talk about?",
+    "answer": "A period when it was difficult to get funding for AI projects",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 1},
+      {"source": "Artificial_intelligence.pdf", "page": 24},
+      {"source": "Artificial_intelligenceAR.pdf", "page": 1}
+    ]
+  },
+  {
+    "type": "vague",
+    "question": "who were the dartmouth guys that ran AI research for decades?",
+    "answer": "John McCarthy, Marvin Minsky, Allen Newell and Herbert Simon",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 2},
+      {"source": "Artificial_intelligence.pdf", "page": 24}
+    ]
+  },
+  {
+    "type": "vague",
+    "question": "مين اللي قال إن الآلات بتقدر تسوي أي شغل يسويه الإنسان خلال عشرين سنة؟",
+    "answer": "هربرت سيمون، سنة 1965",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 3},
+      {"source": "Artificial_intelligence.pdf", "page": 24}
+    ]
+  },
+  {
+    "type": "vague",
+    "question": "what brought AI back to life in the early 80s?",
+    "answer": "The commercial success of expert systems",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 24},
+      {"source": "Artificial_intelligenceAR.pdf", "page": 3}
+    ]
+  },
+  {
+    "type": "detail",
+    "question": "How big was the AI market by 1985?",
+    "answer": "Over a billion dollars",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 24},
+      {"source": "Artificial_intelligenceAR.pdf", "page": 3}
+    ]
+  },
+  {
+    "type": "detail",
+    "question": "How many AI tech companies agreed to safety commitments at the AI Seoul Summit in May 2024?",
+    "answer": "16",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 22}
+    ]
+  },
+  {
+    "type": "detail",
+    "question": "On what exact date did Deep Blue beat Garry Kasparov?",
+    "answer": "11 May 1997",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 10}
+    ]
+  },
+  {
+    "type": "detail",
+    "question": "How many users did ChatGPT gain in its first two months?",
+    "answer": "Over 100 million",
+    "sources": [
+      {"source": "Artificial_intelligence.pdf", "page": 25},
+      {"source": "Artificial_intelligenceAR.pdf", "page": 4}
+    ]
+  },
+  {
+    "type": "detail",
+    "question": "متى أعلنت مايكروسوفت عن استثمارها متعدد السنوات بمليارات الدولارات في أوبن إيه آي؟",
+    "answer": "يناير 2023",
+    "sources": [
+      {"source": "Artificial_intelligenceAR.pdf", "page": 4}
+    ]
+  },
+  {
+    "type": "unanswerable",
+    "question": "How much did Google pay to acquire DeepMind?",
+    "answer": "I don't know",
+    "sources": []
+  },
+  {
+    "type": "unanswerable",
+    "question": "What programming language was AlphaGo written in?",
+    "answer": "I don't know",
+    "sources": []
+  },
+  {
+    "type": "unanswerable",
+    "question": "How old was Geoffrey Hinton when he received the Nobel Prize?",
+    "answer": "I don't know",
+    "sources": []
+  },
+  {
+    "type": "unanswerable",
+    "question": "كم سعر سهم شركة إنفيديا اليوم؟",
+    "answer": "I don't know",
+    "sources": []
+  },
+  {
+    "type": "unanswerable",
+    "question": "كم كانت القيمة المالية لجائزة نوبل في الكيمياء سنة 2024؟",
+    "answer": "I don't know",
+    "sources": []
+  },
+  {
+    "type": "unanswerable",
+    "question": "How many people work at Google DeepMind?",
+    "answer": "I don't know",
+    "sources": []
   }
 ]
