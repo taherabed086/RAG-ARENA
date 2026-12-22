@@ -1,0 +1,248 @@
+{
+  "technique": "keyword",
+  "date": "2026-12-22",
+  "config": {
+    "top_k": 3,
+    "chunk_size": 400,
+    "chunk_overlap": 80,
+    "embed_model": "intfloat/multilingual-e5-small",
+    "llm_model": "qwen2.5:7b"
+  },
+  "summary": {
+    "hit_rate": 0.42105263157894735,
+    "mrr": 0.3333333333333333,
+    "ms_per_question": 13.617315789145467,
+    "correct": 0.3684210526315789,
+    "faithful": 0.8260869565217391,
+    "idk_unanswerable": 1.0,
+    "idk_answerable": 0.631578947368421
+  },
+  "questions": [
+    {
+      "question": "What was the first AI program?",
+      "type": "easy",
+      "expected": "Logic Theorist",
+      "rank": null,
+      "answer": "I don't know.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "من صاغ مصطلح الذكاء الاصطناعي وفي أي سنة؟",
+      "type": "easy",
+      "expected": "جون مكارثي، سنة 1955",
+      "rank": 1,
+      "answer": "مصطلح الذكاء الاصطناعي صاغه مصطلحون مكارثي في عام 1955 [Artificial_intelligenceAR.pdf, p.2].",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "Which law says that the number of transistors on a chip doubles about every year and a half?",
+      "type": "easy",
+      "expected": "Moore's law",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.16]",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "Which country hosted the first worldwide meeting about AI safety, and when?",
+      "type": "easy",
+      "expected": "The United Kingdom, in November 2023",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.1] [Artificial_intelligence.pdf, p.2] do not contain information about the first worldwide meeting about AI safety or its host country.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "When did the EU's AI law take effect?",
+      "type": "easy",
+      "expected": "1 August 2024",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.1] [Artificial_intelligence.pdf, p.2] do not contain information about the EU's AI law or its effective date.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "ما اسم الحاسوب الذي تغلب على بطل العالم في الشطرنج، وفي أي سنة؟",
+      "type": "easy",
+      "expected": "ديب بلو، سنة 1997",
+      "rank": 3,
+      "answer": "الحاسوب الذي تغلب على بطل العالم في الشطرنج هو ديب بلو، وحدث ذلك في سنة 1997 [Artificial_intelligenceAR.pdf, p.1].",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "من أول من تولى وزارة الذكاء الاصطناعي في الإمارات؟",
+      "type": "easy",
+      "expected": "عمر سلطان العلماء",
+      "rank": null,
+      "answer": "I don't know.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "ما النموذج الذي فاز بمسابقة تصنيف الصور سنة 2012؟",
+      "type": "easy",
+      "expected": "أليكس نت (AlexNet)",
+      "rank": 1,
+      "answer": "نموذج \"أليكس نت\" فاز بمسابقة تصنيف الصور سنة 2012 [Artificial_intelligenceAR.pdf, p.3].",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "How much does a ChatGPT Plus subscription cost per month?",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.14]",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "كم عدد موظفي شركة OpenAI؟",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligenceAR.pdf, p.4]",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "كم نسبة الصينيين الذين يرون أن فوائد منتجات الذكاء الاصطناعي أكبر من عيوبها؟",
+      "type": "cross_lingual",
+      "expected": "78%",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligenceAR.pdf, p.9]",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "ماذا كان اسم Copilot Search من مايكروسوفت عند إطلاقه؟",
+      "type": "cross_lingual",
+      "expected": "Bing Chat",
+      "rank": 1,
+      "answer": "اسم Copilot Search من مايكروسوفت عند إطلاقه كان Bing Chat [Artificial_intelligence.pdf, p.12].",
+      "idk": false,
+      "faithful": false,
+      "correct": true
+    },
+    {
+      "question": "من ابتكر كلمة روبوت، وفي أي عمل؟",
+      "type": "cross_lingual",
+      "expected": "Karel Čapek، في مسرحية R.U.R. سنة 1921",
+      "rank": null,
+      "answer": "I don't know. The provided context does not contain information about who invented the term \"robot\" or in which work it was coined.",
+      "idk": true,
+      "faithful": false,
+      "correct": false
+    },
+    {
+      "question": "Who was the first minister for artificial intelligence in the UAE?",
+      "type": "cross_lingual",
+      "expected": "Omar Sultan Al Olama",
+      "rank": null,
+      "answer": "I don't know.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "Which piece of music was composed with the help of a computer at the University of Illinois in 1957?",
+      "type": "cross_lingual",
+      "expected": "Illiac Suite",
+      "rank": null,
+      "answer": "I don't know.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "How often did commercial systems misjudge the gender of dark-skinned women in the 2018 study?",
+      "type": "cross_lingual",
+      "expected": "Up to 34.7% of the time",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.27] [Artificial_intelligence.pdf, p.29]",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "How many chess positions could Deep Blue evaluate per second?",
+      "type": "cross_lingual",
+      "expected": "About 200 million",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.10]",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "why did the money for AI dry up in the 70s?",
+      "type": "vague",
+      "expected": "The U.S. and British governments cut funding in 1974 after criticism by James Lighthill and pressure from the U.S. Congress",
+      "rank": 2,
+      "answer": "I don't know. The context provided does not specify exactly when the money for AI dried up in the 70s or provide a detailed reason for the funding cut. It mentions that beginning with the collapse of the Lisp Machine market in 1987, AI fell into disrepute, but this is closer to 1980s rather than the 1970s as asked in the question. [Artificial_intelligence.pdf, p.24]",
+      "idk": true,
+      "faithful": false,
+      "correct": false
+    },
+    {
+      "question": "مين من ديب مايند أخذ نوبل الكيمياء؟",
+      "type": "vague",
+      "expected": "ديميس هاسابيس وجون جمبر",
+      "rank": 1,
+      "answer": "جو جمبر ديميس هاسابيس من ديب مايند أخذ نوبل الكيمياء [Artificial_intelligenceAR.pdf, p.4].",
+      "idk": false,
+      "faithful": false,
+      "correct": true
+    },
+    {
+      "question": "How many experts sit on the UN scientific panel on AI?",
+      "type": "detail",
+      "expected": "40",
+      "rank": 2,
+      "answer": "The UN scientific panel on AI consists of 40 members. [Artificial_intelligence.pdf, p.23]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "How much money does McKinsey expect to go into US AI infrastructure by 2030?",
+      "type": "detail",
+      "expected": "$2.7 trillion",
+      "rank": 1,
+      "answer": "McKinsey & Company estimated that by 2030, $2.7 trillion would be invested into AI infrastructure and data centres in the US. [Artificial_intelligence.pdf, p.14]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "How many people attended the 1956 Dartmouth workshop?",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.16]",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "متى توفي جون مكارثي؟",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.2].",
+      "idk": true,
+      "faithful": true
+    }
+  ]
+}

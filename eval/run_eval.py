@@ -1,16 +1,25 @@
-"""Score the retriever on the test set."""
+"""Score each technique's retrieval and answers on the test set."""
 import json
 import time
+from datetime import date
 from pathlib import Path
 
 from judge import judge_correctness, judge_faithfulness, says_idk
 from rag_arena.chunking import chunk_pages
-from rag_arena.config import DATA_DIR, TOP_K
+from rag_arena.config import (
+    CHUNK_OVERLAP,
+    CHUNK_SIZE,
+    DATA_DIR,
+    EMBED_MODEL,
+    LLM_MODEL,
+    TOP_K,
+)
 from rag_arena.generation import build_prompt, generate
 from rag_arena.loaders import load_pdfs
 from rag_arena.retrievers import build_index, retrieve, retrieve_keyword
 
 TEST_SET = Path(__file__).parent / "test_set.json"
+RESULTS_DIR = Path(__file__).parent / "results"
 
 
 def first_hit_rank(hits: list[dict], sources: list[dict]) -> int | None:
@@ -61,6 +70,31 @@ def answer_metrics(test_set: list[dict], grades: list[dict]) -> dict:
     }
 
 
+def save_results(name: str, summary: dict, questions: list[dict]) -> Path:
+    """Write one technique's scores, settings and per-question grades to JSON.
+
+    The settings are saved too, so a score can always be traced back to
+    the exact setup that produced it.
+    """
+    RESULTS_DIR.mkdir(exist_ok=True)
+    path = RESULTS_DIR / f"{name}.json"
+    data = {
+        "technique": name,
+        "date": date.today().isoformat(),
+        "config": {
+            "top_k": TOP_K,
+            "chunk_size": CHUNK_SIZE,
+            "chunk_overlap": CHUNK_OVERLAP,
+            "embed_model": EMBED_MODEL,
+            "llm_model": LLM_MODEL,
+        },
+        "summary": summary,
+        "questions": questions,
+    }
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    return path
+
+
 if __name__ == "__main__":
     test_set = json.loads(TEST_SET.read_text(encoding="utf-8"))
     # Unanswerable questions have no correct page, so they are not scored here.
@@ -107,3 +141,17 @@ if __name__ == "__main__":
             f"IDK on unanswerable: {m['idk_unanswerable']:.0%} (high is good)  "
             f"IDK on answerable: {m['idk_answerable']:.0%} (low is good)"
         )
+
+        summary = {
+            "hit_rate": len(found) / len(ranks),
+            "mrr": mean_reciprocal_rank(ranks),
+            "ms_per_question": ms,
+            **m,
+        }
+        rank_of = {t["question"]: r for t, r in zip(answerable, ranks)}
+        questions = [
+            {"question": t["question"], "type": t["type"], "expected": t["answer"],
+             "rank": rank_of.get(t["question"]), **g}
+            for t, g in zip(test_set, grades)
+        ]
+        print(f"Saved to {save_results(name, summary, questions)}")
