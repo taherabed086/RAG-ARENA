@@ -1,6 +1,6 @@
 {
   "technique": "keyword",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "config": {
     "top_k": 3,
     "chunk_size": 400,
@@ -11,7 +11,7 @@
   "summary": {
     "hit_rate": 0.425,
     "mrr": 0.36666666666666664,
-    "ms_per_question": 5.21577750000688,
+    "ms_per_question": 5.118807500002731,
     "correct": 0.375,
     "faithful": 0.78,
     "idk_unanswerable": 1.0,

@@ -121,3 +121,38 @@ def retrieve_bm25(
     scores = bm25.get_scores(tokenize(question))  # one score per chunk
     best = sorted(range(len(chunks)), key=lambda i: scores[i], reverse=True)[:k]
     return [{**chunks[i], "score": float(scores[i])} for i in best if scores[i] > 0]
+
+
+def rrf_merge(rankings: list[list[dict]], rrf_k: int = 60) -> list[dict]:
+    """Merge several ranked hit lists with Reciprocal Rank Fusion, best first.
+
+    Scores from different retrievers are on different scales (cosine ~0.8,
+    BM25 ~12), so they are ignored: only each chunk's rank is used.
+    A chunk gets 1 / (rrf_k + rank) from every list it appears in, so chunks
+    that several retrievers agree on rise to the top.
+    """
+    fused: dict[str, dict] = {}
+    for hits in rankings:
+        for rank, hit in enumerate(hits, start=1):
+            if hit["id"] not in fused:
+                fused[hit["id"]] = {**hit, "score": 0.0}
+            fused[hit["id"]]["score"] += 1 / (rrf_k + rank)
+    return sorted(fused.values(), key=lambda h: h["score"], reverse=True)
+
+
+def retrieve_hybrid(
+    question: str,
+    collection: chromadb.Collection,
+    bm25: BM25Okapi,
+    chunks: list[dict],
+    k: int = TOP_K,
+    candidates: int = 10,
+) -> list[dict]:
+    """Return the top k chunks from BM25 and vector search merged with RRF.
+
+    Each retriever returns `candidates` hits (more than k), so a chunk
+    ranked 4th by both can still beat one ranked 1st by only one.
+    """
+    keyword_hits = retrieve_bm25(question, bm25, chunks, k=candidates)
+    vector_hits = retrieve(question, collection, k=candidates)
+    return rrf_merge([keyword_hits, vector_hits])[:k]

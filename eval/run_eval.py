@@ -21,6 +21,7 @@ from rag_arena.retrievers import (
     build_index,
     retrieve,
     retrieve_bm25,
+    retrieve_hybrid,
     retrieve_keyword,
 )
 
@@ -113,6 +114,7 @@ if __name__ == "__main__":
         "keyword": lambda q: retrieve_keyword(q, chunks),
         "bm25": lambda q: retrieve_bm25(q, bm25, chunks),
         "embeddings": lambda q: retrieve(q, collection),
+        "hybrid": lambda q: retrieve_hybrid(q, collection, bm25, chunks),
     }
 
     for name, search in techniques.items():

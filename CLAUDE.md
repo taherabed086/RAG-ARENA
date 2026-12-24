@@ -73,7 +73,8 @@ Data: start with the small files in `data/`, then use a public dataset with read
 - [x] Step 4 — test set grown to 50 (11 easy, 15 cross_lingual, 7 vague, 7 detail, 10 unanswerable). Baseline: embeddings 65% hit, 50% correct; keyword 42% hit, 38% correct
 - [x] Step 5 — `tokenize` in `retrievers.py` (lowercase, strip Arabic diacritics, `\w+` drops punctuation)
 - [x] Step 5 — `build_bm25` + `retrieve_bm25` (`rank_bm25`, epsilon=0). BM25: 50% hit, MRR 0.45, 40% correct (better than keyword, below embeddings)
-- [ ] Step 5 — `rrf_merge` + `retrieve_hybrid` (BM25 + embeddings), measure
+- [x] Step 5 — `rrf_merge` + `retrieve_hybrid` (BM25 + embeddings, 10 candidates each, rrf_k=60). Hybrid is WORSE than embeddings: 60% hit, 40% correct, 68% faithful. Cause: pypdf glues Arabic words (`أكتوبرالإمارات`), so BM25 returns wrong chunks that RRF rewards
+- [ ] Step 5 — fix Arabic PDF extraction first (glued words, wrong order), then re-measure all techniques
 - [ ] Step 5 — then `arabic_light_stem` as a separate toggle (strip ال / وال / بال / لل ..., min length), measured on its own
 - Known issues found by eval: cross_lingual retrieval is weak (2/15 hits); pypdf extracts Arabic lines in the wrong word order
 

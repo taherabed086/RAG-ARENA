@@ -1,6 +1,6 @@
 {
   "technique": "embeddings",
-  "date": "2026-12-22",
+  "date": "2026-12-24",
   "config": {
     "top_k": 3,
     "chunk_size": 400,
@@ -11,11 +11,11 @@
   "summary": {
     "hit_rate": 0.65,
     "mrr": 0.6208333333333333,
-    "ms_per_question": 15.991380000195933,
+    "ms_per_question": 10.456172500016692,
     "correct": 0.5,
-    "faithful": 0.78,
+    "faithful": 0.76,
     "idk_unanswerable": 1.0,
-    "idk_answerable": 0.375
+    "idk_answerable": 0.4
   },
   "questions": [
     {
@@ -191,7 +191,7 @@
       "type": "vague",
       "expected": "The U.S. and British governments cut funding in 1974 after criticism by James Lighthill and pressure from the U.S. Congress",
       "rank": 1,
-      "answer": "I don't know.\n\nThe provided context does not specify why money for AI dried up in the 1970s. The closest relevant information is about the market reaching over a billion dollars by 1985 and the subsequent periods of funding issues, but it does not detail the 1970s specifically. [Artificial_intelligence.pdf, p.24]",
+      "answer": "I don't know.\n\nThe provided context does not specify why money for AI dried up in the 1970s. The closest relevant information is about the market reaching over a billion dollars by 1985 and the subsequent periods of funding issues, but it does not detail the 1970s specifically.",
       "idk": true,
       "faithful": true,
       "correct": false
@@ -201,7 +201,7 @@
       "type": "vague",
       "expected": "ديميس هاسابيس وجون جمبر",
       "rank": 1,
-      "answer": "«ألفا فولد» عن تطويرهما نظام ديبي مايند نال نصف جائزة نوبل في الكيمياء [Artificial_intelligenceAR.pdf, p.4].",
+      "answer": "«ألفا فولد» نال جائزة نوبل في الكيمياء، ويشير ذلك إلى مطوّري نظام «ألفا فولد»، وليس شخصًا معينًا من ديب مايند. [Artificial_intelligenceAR.pdf, p.4]",
       "idk": false,
       "faithful": false,
       "correct": false
@@ -231,7 +231,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know. [Artificial_intelligenceAR.pdf, p.2] mentions the Dartmouth workshop and the year 1956 but does not specify the number of attendees.",
+      "answer": "I don't know. [Artificial_intelligenceAR.pdf, p.2] mentions that the workshop was held in 1956 and was led by figures such as Marvin Minsky, John McCarthy, and others, but it does not specify the number of attendees.",
       "idk": true,
       "faithful": true
     },
@@ -259,9 +259,9 @@
       "type": "easy",
       "expected": "AlphaGo",
       "rank": 1,
-      "answer": "AlphaGo, developed by DeepMind, beat the world champion Go player Lee Sedol in March 2016. [Artificial_intelligence.pdf, p.10]",
+      "answer": "AlphaGo, developed by DeepMind, beat the world champion Go player in 2015. However, in March 2016, AlphaGo won 4 out of 5 games of Go in a match with Go champion Lee Sedol, becoming the first computer Go-playing system to beat a professional Go player. [Artificial_intelligence.pdf, p.10]",
       "idk": false,
-      "faithful": true,
+      "faithful": false,
       "correct": true
     },
     {
@@ -349,8 +349,8 @@
       "type": "cross_lingual",
       "expected": "Ke Jie",
       "rank": null,
-      "answer": "السؤال غير دقيق في معلوماته، حيث أن المباراة بين AlphaGo ولاعب غو الكوري الجنوبي لم تحدث في 2017، بل في مارس 2016. لاعب غو الكوري الجنوبي الذي هزمته برنامج AlphaGo كان من أقوى لاعبي غو في العالم آنذاك، لكن السؤال لا يذكر اسمه. [Artificial_intelligenceAR.pdf, p.4]",
-      "idk": false,
+      "answer": "السؤال غير متعلق بالمعلومات المتاحة في الملف، حيث لا يوجد ذكر لأي لاعب غو في العالم في الملف. الملف يتحدث عن فوز AlphaGo على لاعب كوري جنوبي في عام 2016، وليس في 2017. لذا، وفقًا للتعليمات، أقول: \"I don't know\". [Artificial_intelligenceAR.pdf, p.4]",
+      "idk": true,
       "faithful": false,
       "correct": false
     },
