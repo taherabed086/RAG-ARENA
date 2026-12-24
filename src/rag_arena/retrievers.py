@@ -1,7 +1,9 @@
 """Retrievers: store chunks in a vector database and search them."""
+import re
 from pathlib import Path
 
 import chromadb
+from rank_bm25 import BM25Okapi
 
 from rag_arena.config import COLLECTION_NAME, DB_DIR, TOP_K
 from rag_arena.embeddings import embed
@@ -76,3 +78,46 @@ def retrieve_keyword(question: str, chunks: list[dict], k: int = TOP_K) -> list[
         {**c, "score": len(q_words & set(c["text"].lower().split()))} for c in chunks
     ]
     return sorted(scored, key=lambda c: c["score"], reverse=True)[:k]
+
+
+# Arabic short-vowel marks (tashkeel): fathatan ... sukun.
+ARABIC_DIACRITICS = re.compile(r"[\u064B-\u0652]")
+
+
+def tokenize(text: str) -> list[str]:
+    r"""Split text into lowercase words for keyword search (BM25).
+
+    Arabic diacritics are removed first: `\w` does not match them, so they
+    would cut a word in two. Then `\w+` keeps runs of letters and digits in
+    any script and drops punctuation, so "intelligence," == "intelligence".
+    """
+    text = ARABIC_DIACRITICS.sub("", text.lower())
+    return re.findall(r"\w+", text)
+
+
+def build_bm25(chunks: list[dict]) -> BM25Okapi:
+    """Build a BM25 keyword index over the chunks, once.
+
+    The index stores each word's IDF and each chunk's length, so a search
+    only has to score the question. Chunk i in `chunks` is document i in
+    the index, so the order of `chunks` must not change afterwards.
+
+    epsilon=0: words in more than half of the chunks (like "the") get
+    IDF 0. The default floor (0.25 * average IDF) gave "the" a higher IDF
+    than "intelligence".
+    """
+    return BM25Okapi([tokenize(c["text"]) for c in chunks], epsilon=0)
+
+
+def retrieve_bm25(
+    question: str, bm25: BM25Okapi, chunks: list[dict], k: int = TOP_K
+) -> list[dict]:
+    """Return the k chunks with the highest BM25 score for `question`, best first.
+
+    `bm25` must be built from the same `chunks`, in the same order.
+    Chunks with score 0 share no useful word with the question, so they
+    are dropped: fewer than k hits can come back.
+    """
+    scores = bm25.get_scores(tokenize(question))  # one score per chunk
+    best = sorted(range(len(chunks)), key=lambda i: scores[i], reverse=True)[:k]
+    return [{**chunks[i], "score": float(scores[i])} for i in best if scores[i] > 0]

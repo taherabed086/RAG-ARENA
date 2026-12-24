@@ -71,6 +71,10 @@ Data: start with the small files in `data/`, then use a public dataset with read
 - [x] Step 4 — `save_results`: scores, config and per-question grades in `eval/results/<technique>.json`
 - [x] Step 4 — judge validation: I agreed with 19/19 correctness verdicts, so no jury / bigger judge for now (faithfulness not validated yet)
 - [x] Step 4 — test set grown to 50 (11 easy, 15 cross_lingual, 7 vague, 7 detail, 10 unanswerable). Baseline: embeddings 65% hit, 50% correct; keyword 42% hit, 38% correct
+- [x] Step 5 — `tokenize` in `retrievers.py` (lowercase, strip Arabic diacritics, `\w+` drops punctuation)
+- [x] Step 5 — `build_bm25` + `retrieve_bm25` (`rank_bm25`, epsilon=0). BM25: 50% hit, MRR 0.45, 40% correct (better than keyword, below embeddings)
+- [ ] Step 5 — `rrf_merge` + `retrieve_hybrid` (BM25 + embeddings), measure
+- [ ] Step 5 — then `arabic_light_stem` as a separate toggle (strip ال / وال / بال / لل ..., min length), measured on its own
 - Known issues found by eval: cross_lingual retrieval is weak (2/15 hits); pypdf extracts Arabic lines in the wrong word order
 
 Update this checklist as steps are finished.

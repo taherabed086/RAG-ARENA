@@ -16,7 +16,13 @@ from rag_arena.config import (
 )
 from rag_arena.generation import build_prompt, generate
 from rag_arena.loaders import load_pdfs
-from rag_arena.retrievers import build_index, retrieve, retrieve_keyword
+from rag_arena.retrievers import (
+    build_bm25,
+    build_index,
+    retrieve,
+    retrieve_bm25,
+    retrieve_keyword,
+)
 
 TEST_SET = Path(__file__).parent / "test_set.json"
 RESULTS_DIR = Path(__file__).parent / "results"
@@ -102,8 +108,10 @@ if __name__ == "__main__":
 
     chunks = chunk_pages(load_pdfs(DATA_DIR))
     collection = build_index(chunks)
+    bm25 = build_bm25(chunks)
     techniques = {
         "keyword": lambda q: retrieve_keyword(q, chunks),
+        "bm25": lambda q: retrieve_bm25(q, bm25, chunks),
         "embeddings": lambda q: retrieve(q, collection),
     }
 

@@ -1,0 +1,512 @@
+{
+  "technique": "bm25",
+  "date": "2026-12-23",
+  "config": {
+    "top_k": 3,
+    "chunk_size": 400,
+    "chunk_overlap": 80,
+    "embed_model": "intfloat/multilingual-e5-small",
+    "llm_model": "qwen2.5:7b"
+  },
+  "summary": {
+    "hit_rate": 0.5,
+    "mrr": 0.4458333333333333,
+    "ms_per_question": 1.9626875000085418,
+    "correct": 0.4,
+    "faithful": 0.76,
+    "idk_unanswerable": 1.0,
+    "idk_answerable": 0.475
+  },
+  "questions": [
+    {
+      "question": "What was the first AI program?",
+      "type": "easy",
+      "expected": "Logic Theorist",
+      "rank": 1,
+      "answer": "The first AI program, Logic Theorist, was presented at the workshop, created by future Turing Award [Artificial_intelligence.pdf, p.24]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "من صاغ مصطلح الذكاء الاصطناعي وفي أي سنة؟",
+      "type": "easy",
+      "expected": "جون مكارثي، سنة 1955",
+      "rank": 1,
+      "answer": "صاغ مصطلح الذكاء الاصطناعي جون مكارثي في عام 1955 [Artificial_intelligenceAR.pdf, p.2].",
+      "idk": false,
+      "faithful": false,
+      "correct": true
+    },
+    {
+      "question": "Which law says that the number of transistors on a chip doubles about every year and a half?",
+      "type": "easy",
+      "expected": "Moore's law",
+      "rank": null,
+      "answer": "I don't know.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "Which country hosted the first worldwide meeting about AI safety, and when?",
+      "type": "easy",
+      "expected": "The United Kingdom, in November 2023",
+      "rank": 1,
+      "answer": "The first global AI Safety Summit was held in the United Kingdom in November 2023. [Artificial_intelligence.pdf, p.23]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "When did the EU's AI law take effect?",
+      "type": "easy",
+      "expected": "1 August 2024",
+      "rank": null,
+      "answer": "I don't know.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "ما اسم الحاسوب الذي تغلب على بطل العالم في الشطرنج، وفي أي سنة؟",
+      "type": "easy",
+      "expected": "ديب بلو، سنة 1997",
+      "rank": 1,
+      "answer": "اسم الحاسوب الذي تغلب على بطل العالم في الشطرنج هو آي بي إم [Artificial_intelligenceAR.pdf, p.3], وحدث ذلك في سنة 1997 [Artificial_intelligenceAR.pdf, p.3].",
+      "idk": false,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "من أول من تولى وزارة الذكاء الاصطناعي في الإمارات؟",
+      "type": "easy",
+      "expected": "عمر سلطان العلماء",
+      "rank": null,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.10].",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "ما النموذج الذي فاز بمسابقة تصنيف الصور سنة 2012؟",
+      "type": "easy",
+      "expected": "أليكس نت (AlexNet)",
+      "rank": 1,
+      "answer": "نموذج \"أليكس نت\" فاز بمسابقة تصنيف الصور سنة 2012 [Artificial_intelligenceAR.pdf, p.3].",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "How much does a ChatGPT Plus subscription cost per month?",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.56]",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "كم عدد موظفي شركة OpenAI؟",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. The provided context does not contain information about the number of employees at OpenAI.",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "كم نسبة الصينيين الذين يرون أن فوائد منتجات الذكاء الاصطناعي أكبر من عيوبها؟",
+      "type": "cross_lingual",
+      "expected": "78%",
+      "rank": null,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.19].",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "ماذا كان اسم Copilot Search من مايكروسوفت عند إطلاقه؟",
+      "type": "cross_lingual",
+      "expected": "Bing Chat",
+      "rank": 1,
+      "answer": "اسم Copilot Search من مايكروسوفت عند إطلاقه كان Bing Chat [Artificial_intelligence.pdf, p.12].",
+      "idk": false,
+      "faithful": false,
+      "correct": true
+    },
+    {
+      "question": "من ابتكر كلمة روبوت، وفي أي عمل؟",
+      "type": "cross_lingual",
+      "expected": "Karel Čapek، في مسرحية R.U.R. سنة 1921",
+      "rank": null,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.8].",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "Who was the first minister for artificial intelligence in the UAE?",
+      "type": "cross_lingual",
+      "expected": "Omar Sultan Al Olama",
+      "rank": null,
+      "answer": "I don't know.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "Which piece of music was composed with the help of a computer at the University of Illinois in 1957?",
+      "type": "cross_lingual",
+      "expected": "Illiac Suite",
+      "rank": null,
+      "answer": "I don't know.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "How often did commercial systems misjudge the gender of dark-skinned women in the 2018 study?",
+      "type": "cross_lingual",
+      "expected": "Up to 34.7% of the time",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.17] and [Artificial_intelligence.pdf, p.23] do not contain information about a 2018 study on misjudging the gender of dark-skinned women by commercial systems.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "How many chess positions could Deep Blue evaluate per second?",
+      "type": "cross_lingual",
+      "expected": "About 200 million",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.10]",
+      "idk": true,
+      "faithful": false,
+      "correct": false
+    },
+    {
+      "question": "why did the money for AI dry up in the 70s?",
+      "type": "vague",
+      "expected": "The U.S. and British governments cut funding in 1974 after criticism by James Lighthill and pressure from the U.S. Congress",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.19] [Artificial_intelligence.pdf, p.39] [Artificial_intelligence.pdf, p.47] do not provide information about why funding for AI dried up in the 1970s.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "مين من ديب مايند أخذ نوبل الكيمياء؟",
+      "type": "vague",
+      "expected": "ديميس هاسابيس وجون جمبر",
+      "rank": 1,
+      "answer": "我没有找到关于谁从Deep Mind获得诺贝尔化学奖的信息，因此无法给出答案。[Artificial_intelligenceAR.pdf, p.4] 中提到的是Deep Mind开发了AlphaGo，并且与化学奖无关。[Artificial_intelligenceAR.pdf, p.4] 和 [Artificial_intelligenceAR.pdf, p.9] 中讨论的主题与问题无关。因此，根据提供的上下文，我无法回答这个问题。[Artificial_intelligenceAR.pdf, p.4]",
+      "idk": false,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "How many experts sit on the UN scientific panel on AI?",
+      "type": "detail",
+      "expected": "40",
+      "rank": 2,
+      "answer": "The UN scientific panel on AI consists of 40 members. [Artificial_intelligence.pdf, p.23]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "How much money does McKinsey expect to go into US AI infrastructure by 2030?",
+      "type": "detail",
+      "expected": "$2.7 trillion",
+      "rank": 1,
+      "answer": "McKinsey & Company estimated that by 2030, $2.7 trillion would be invested into AI infrastructure and data centres in the US [Artificial_intelligence.pdf, p.14].",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "How many people attended the 1956 Dartmouth workshop?",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.24] does not provide the number of attendees for the 1956 Dartmouth workshop.",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "متى توفي جون مكارثي؟",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. The provided context does not contain any information about when John McCarthy died.",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "من فاز بجائزة نوبل في الفيزياء سنة 2024 عن أعمالهما في الشبكات العصبية؟",
+      "type": "easy",
+      "expected": "جون هوبفيلد وجيفري هينتون",
+      "rank": 1,
+      "answer": "لا يوجد اسم محدد للفائزين بجائزة نوبل في الفيزياء سنة 2024 في السياق المقدم. السياق يشير إلى أن جائزة نوبل في الفيزياء سنة 2024 ستمنح \"لأوكتافا فولد\" و\"جيميناي\" عن تطويرهما نظام ديープ ميند، لكنه لا يذكر اسماء العلماء المحددة. [Artificial_intelligenceAR.pdf, p.4]",
+      "idk": false,
+      "faithful": false,
+      "correct": false
+    },
+    {
+      "question": "Which program beat Go champion Lee Sedol in March 2016?",
+      "type": "easy",
+      "expected": "AlphaGo",
+      "rank": 1,
+      "answer": "AlphaGo, developed by DeepMind, beat the Go champion Lee Sedol in March 2016. [Artificial_intelligence.pdf, p.10]",
+      "idk": false,
+      "faithful": false,
+      "correct": true
+    },
+    {
+      "question": "What is the trend called that says GPUs improve even faster than Moore's law?",
+      "type": "easy",
+      "expected": "Huang's law, named after Nvidia CEO Jensen Huang",
+      "rank": 1,
+      "answer": "The trend called Huang's law refers to the faster improvements in GPUs compared to Moore's law. [Artificial_intelligence.pdf, p.9]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "What was the name of the first mobile robot that could reason about and plan its own actions?",
+      "type": "cross_lingual",
+      "expected": "Shakey, developed at the Stanford Research Institute between 1966 and 1972",
+      "rank": null,
+      "answer": "I don't know.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "By what score did AlphaGo Zero beat the earlier version of AlphaGo?",
+      "type": "cross_lingual",
+      "expected": "100 games to 0",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.39] mentions AlphaGo Zero but does not provide the score of its victory over the earlier version of AlphaGo.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "How many parameters did GPT-3 have?",
+      "type": "cross_lingual",
+      "expected": "About 175 billion",
+      "rank": null,
+      "answer": "I don't know. The context provided does not specify the number of parameters for GPT-3. It only mentions that GPT-2 had 1.5 billion parameters, but the exact number for GPT-3 is not given. [Artificial_intelligence.pdf, p.56]",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "How many of the six problems did Gemini solve at the 2025 International Mathematical Olympiad?",
+      "type": "cross_lingual",
+      "expected": "Five of the six",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.11] mentions that Gemini Deep Think achieved gold medal results, but it does not specify how many of the six problems it solved.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "In which city was the 2016 Go match between AlphaGo and Lee Sedol held?",
+      "type": "cross_lingual",
+      "expected": "Seoul",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.10]",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "What top-5 error rate did AlexNet reach in the 2012 ImageNet competition?",
+      "type": "cross_lingual",
+      "expected": "About 15%, against 26% for the runner-up",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.10] and [Artificial_intelligence.pdf, p.25] do not contain information about the error rate of AlexNet in the 2012 ImageNet competition.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "ما اسم نظام آي بي إم الذي هزم بطلي برنامج Jeopardy! سنة 2011؟",
+      "type": "cross_lingual",
+      "expected": "Watson",
+      "rank": null,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.3]. The provided context does not contain information about a system that won on Jeopardy! in 2011.",
+      "idk": true,
+      "faithful": false,
+      "correct": false
+    },
+    {
+      "question": "من هو أفضل لاعب غو في العالم الذي هزمه AlphaGo سنة 2017؟",
+      "type": "cross_lingual",
+      "expected": "Ke Jie",
+      "rank": null,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4]. The context does not provide information about who AlphaGo defeated in 2017.",
+      "idk": true,
+      "faithful": true,
+      "correct": false
+    },
+    {
+      "question": "why did AI crash again in the late 80s?",
+      "type": "vague",
+      "expected": "The Lisp Machine market collapsed in 1987, which started a second, longer AI winter",
+      "rank": 1,
+      "answer": "AI crashed again in the late 80s due to the collapse of the Lisp Machine market in 1987. [Artificial_intelligence.pdf, p.24]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "what's this AI winter thing people talk about?",
+      "type": "vague",
+      "expected": "A period when it was difficult to get funding for AI projects",
+      "rank": 2,
+      "answer": "The AI winter refers to periods when funding and interest in AI research significantly decreased. This happened at least twice: first, up to the early 1980s, when the focus on high-level symbols for representing mental objects like plans, goals, beliefs, and known facts began to be questioned for its ability to mimic all human cognitive processes; and second, starting with the collapse of the Lisp Machine market in 1987, leading to a longer-lasting downturn in AI's reputation and funding. [Artificial_intelligence.pdf, p.24]",
+      "idk": false,
+      "faithful": false,
+      "correct": true
+    },
+    {
+      "question": "who were the dartmouth guys that ran AI research for decades?",
+      "type": "vague",
+      "expected": "John McCarthy, Marvin Minsky, Allen Newell and Herbert Simon",
+      "rank": null,
+      "answer": "The Dartmouth researchers who were involved in running AI research for decades included Marvin Minsky, John McCarthy, Nathan Rochester, and Claude Shannon. [Artificial_intelligence.pdf, p.68]",
+      "idk": false,
+      "faithful": false,
+      "correct": false
+    },
+    {
+      "question": "مين اللي قال إن الآلات بتقدر تسوي أي شغل يسويه الإنسان خلال عشرين سنة؟",
+      "type": "vague",
+      "expected": "هربرت سيمون، سنة 1965",
+      "rank": 3,
+      "answer": "هربرت سيمون说过，在二十年内，机器将能够做人类能做的一切工作。[Artificial_intelligenceAR.pdf, p.3]",
+      "idk": false,
+      "faithful": false,
+      "correct": true
+    },
+    {
+      "question": "what brought AI back to life in the early 80s?",
+      "type": "vague",
+      "expected": "The commercial success of expert systems",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.30] and [Artificial_intelligence.pdf, p.50-51] do not contain information about what brought AI back to life in the early 80s.",
+      "idk": true,
+      "faithful": false,
+      "correct": false
+    },
+    {
+      "question": "How big was the AI market by 1985?",
+      "type": "detail",
+      "expected": "Over a billion dollars",
+      "rank": 1,
+      "answer": "By 1985, the market for AI had reached over a billion dollars. [Artificial_intelligence.pdf, p.24]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "How many AI tech companies agreed to safety commitments at the AI Seoul Summit in May 2024?",
+      "type": "detail",
+      "expected": "16",
+      "rank": 1,
+      "answer": "16 global AI tech companies agreed to safety commitments at the AI Seoul Summit in May 2024. [Artificial_intelligence.pdf, p.22]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "On what exact date did Deep Blue beat Garry Kasparov?",
+      "type": "detail",
+      "expected": "11 May 1997",
+      "rank": 1,
+      "answer": "On 11 May 1997, Deep Blue became the first computer chess-playing system to beat a reigning world chess champion, Garry Kasparov. [Artificial_intelligence.pdf, p.10]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "How many users did ChatGPT gain in its first two months?",
+      "type": "detail",
+      "expected": "Over 100 million",
+      "rank": 2,
+      "answer": "ChatGPT gained over 100 million users in its first two months. [Artificial_intelligence.pdf, p.25]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
+    },
+    {
+      "question": "متى أعلنت مايكروسوفت عن استثمارها متعدد السنوات بمليارات الدولارات في أوبن إيه آي؟",
+      "type": "detail",
+      "expected": "يناير 2023",
+      "rank": 1,
+      "answer": "我没有找到直接回答这个问题的具体年份，但是根据文档内容，可以推断出相关信息。文档提到“2023年，微软宣布将进行一项多年、数十亿美元的投资于开放人工智能（Open AI）”。因此，答案可能是2023年，但文档中没有明确给出具体日期。\n\n[Artificial_intelligenceAR.pdf, p.4]",
+      "idk": false,
+      "faithful": false,
+      "correct": false
+    },
+    {
+      "question": "How much did Google pay to acquire DeepMind?",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.71]",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "What programming language was AlphaGo written in?",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.6] does not contain information about the programming language used to write AlphaGo.",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "How old was Geoffrey Hinton when he received the Nobel Prize?",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.16] [Artificial_intelligence.pdf, p.52] do not provide information about Geoffrey Hinton's age when he received the Nobel Prize.",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "كم سعر سهم شركة إنفيديا اليوم؟",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. The provided context does not contain any information about Nvidia stock prices.",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "كم كانت القيمة المالية لجائزة نوبل في الكيمياء سنة 2024؟",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.16].",
+      "idk": true,
+      "faithful": true
+    },
+    {
+      "question": "How many people work at Google DeepMind?",
+      "type": "unanswerable",
+      "expected": "I don't know",
+      "rank": null,
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.10] mentions Google DeepMind's models but does not provide information on the number of people working there.",
+      "idk": true,
+      "faithful": false
+    }
+  ]
+}
