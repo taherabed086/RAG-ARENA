@@ -9,13 +9,13 @@
     "llm_model": "qwen2.5:7b"
   },
   "summary": {
-    "hit_rate": 0.6,
-    "mrr": 0.575,
-    "ms_per_question": 12.043869999979506,
-    "correct": 0.4,
-    "faithful": 0.68,
+    "hit_rate": 0.65,
+    "mrr": 0.5791666666666667,
+    "ms_per_question": 12.733897499947489,
+    "correct": 0.5,
+    "faithful": 0.72,
     "idk_unanswerable": 1.0,
-    "idk_answerable": 0.425
+    "idk_answerable": 0.4
   },
   "questions": [
     {
@@ -32,11 +32,11 @@
       "question": "من صاغ مصطلح الذكاء الاصطناعي وفي أي سنة؟",
       "type": "easy",
       "expected": "جون مكارثي، سنة 1955",
-      "rank": 1,
-      "answer": "مصطلح الذكاء الاصطناعي صاغه مصطفى مكارثي في عام 1955 [Artificial_intelligenceAR.pdf, p.2].",
+      "rank": 2,
+      "answer": "جون مكارثي صاغ مصطلح \"الذكاء الاصطناعي\" في سنة 1955 [Artificial_intelligenceAR.pdf, p.2].",
       "idk": false,
-      "faithful": false,
-      "correct": false
+      "faithful": true,
+      "correct": true
     },
     {
       "question": "Which law says that the number of transistors on a chip doubles about every year and a half?",
@@ -63,17 +63,17 @@
       "type": "easy",
       "expected": "1 August 2024",
       "rank": 1,
-      "answer": "I don't know. [Artificial_intelligence.pdf, p.23] mentions the creation and adoption of an AI framework convention in 2024 and 2026 but does not specify when an EU AI law took effect.",
-      "idk": true,
-      "faithful": false,
-      "correct": false
+      "answer": "On 1 August 2024, the EU Artificial Intelligence Act entered into force, establishing the first comprehensive EU-wide AI regulation. [Artificial_intelligence.pdf, p.23]",
+      "idk": false,
+      "faithful": true,
+      "correct": true
     },
     {
       "question": "ما اسم الحاسوب الذي تغلب على بطل العالم في الشطرنج، وفي أي سنة؟",
       "type": "easy",
       "expected": "ديب بلو، سنة 1997",
       "rank": 1,
-      "answer": "اسم الحاسوب الذي تغلب على بطل العالم في الشطرنج هو آي بي إم [Artificial_intelligenceAR.pdf, p.3], وحدث ذلك في سنة 1997 [Artificial_intelligenceAR.pdf, p.3].",
+      "answer": "الحاسوب الذي تغلب على بطل العالم في الشطرنج هو آي بي إم، وقد حدث ذلك في عام 1997 [Artificial_intelligenceAR.pdf, p.3].",
       "idk": false,
       "faithful": true,
       "correct": false
@@ -82,18 +82,18 @@
       "question": "من أول من تولى وزارة الذكاء الاصطناعي في الإمارات؟",
       "type": "easy",
       "expected": "عمر سلطان العلماء",
-      "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.17].",
-      "idk": true,
+      "rank": 1,
+      "answer": "أول من تولى وزارة الذكاء الاصطناعي في الإمارات هو عمر سلطان العلماء، وتولاه في أكتوبر 2017 [Artificial_intelligenceAR.pdf, p.18].",
+      "idk": false,
       "faithful": true,
-      "correct": false
+      "correct": true
     },
     {
       "question": "ما النموذج الذي فاز بمسابقة تصنيف الصور سنة 2012؟",
       "type": "easy",
       "expected": "أليكس نت (AlexNet)",
       "rank": 1,
-      "answer": "نموذج \"أليكس نت\" فاز بمسابقة تصنيف الصور سنة 2012 [Artificial_intelligenceAR.pdf, p.3].",
+      "answer": "نموذج إيميج نت لجامعة تورونتو فاز بمسابقة تصنيف الصور سنة 2012 [Artificial_intelligenceAR.pdf, p.3]",
       "idk": false,
       "faithful": true,
       "correct": true
@@ -130,8 +130,8 @@
       "question": "ماذا كان اسم Copilot Search من مايكروسوفت عند إطلاقه؟",
       "type": "cross_lingual",
       "expected": "Bing Chat",
-      "rank": 1,
-      "answer": "عند إطلاقه، كان اسم Copilot Search من مايكروسوفت باسم Bing Chat [Artificial_intelligence.pdf, p.12].",
+      "rank": 3,
+      "answer": "اسم Copilot Search من مايكروسوفت عند إطلاقه كان Bing Chat [Artificial_intelligenceAR.pdf, p.4]",
       "idk": false,
       "faithful": false,
       "correct": true
@@ -141,7 +141,7 @@
       "type": "cross_lingual",
       "expected": "Karel Čapek، في مسرحية R.U.R. سنة 1921",
       "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.6].",
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4]. The provided context does not contain information about who invented the term \"روبوت\" or in which work it was coined.",
       "idk": true,
       "faithful": true,
       "correct": false
@@ -201,8 +201,8 @@
       "type": "vague",
       "expected": "ديميس هاسابيس وجون جمبر",
       "rank": 1,
-      "answer": "我没有找到关于谁从Deep Mind获得诺贝尔化学奖的信息，因此无法给出答案。[Artificial_intelligenceAR.pdf, p.4] 中提到的是Deep Mind开发了AlphaGo，并且与化学奖无关。[Artificial_intelligenceAR.pdf, p.4] 和 [Artificial_intelligenceAR.pdf, p.9] 中讨论的主题与问题不相关。[Artificial_intelligenceAR.pdf, p.4] 中提到的诺贝尔化学奖是授予了其他科学家，而不是Deep Mind的成员。因此，根据提供的上下文，我无法回答这个问题。",
-      "idk": false,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4].",
+      "idk": true,
       "faithful": true,
       "correct": false
     },
@@ -242,17 +242,17 @@
       "rank": null,
       "answer": "I don't know. The provided context does not contain any information about when John McCarthy died.",
       "idk": true,
-      "faithful": true
+      "faithful": false
     },
     {
       "question": "من فاز بجائزة نوبل في الفيزياء سنة 2024 عن أعمالهما في الشبكات العصبية؟",
       "type": "easy",
       "expected": "جون هوبفيلد وجيفري هينتون",
       "rank": 1,
-      "answer": "لا يوجد اسم محدد للفائزين بجائزة نوبل في الفيزياء سنة 2024 في السياق المقدم. السياق يشير إلى أن جيفري هينتون وجون هوبفيلد حظيا باعتراف علمي رفيع بسبب اكتشافاتهما واختراعاتهما في مجال التعلم الآلي بالشبكات العصبية الاصطناعية، لكنه لا يذكر أنهم فازوا بالجائزة في هذا العام. [Artificial_intelligenceAR.pdf, p.4]",
+      "answer": "جيفري هينتون، أحد رواد التعlearning deep، حاز على جائزة نوبل في الفيزياء سنة 2024 عن أعماله في الشبكات العصبية. [Artificial_intelligenceAR.pdf, p.4]",
       "idk": false,
       "faithful": true,
-      "correct": false
+      "correct": true
     },
     {
       "question": "Which program beat Go champion Lee Sedol in March 2016?",
@@ -269,7 +269,7 @@
       "type": "easy",
       "expected": "Huang's law, named after Nvidia CEO Jensen Huang",
       "rank": 1,
-      "answer": "The trend called sometimes called Huang's law, named after Nvidia co-founder and CEO Jensen Huang. [Artificial_intelligence.pdf, p.9]",
+      "answer": "The trend called Huang's law indicates that GPUs have improved even faster than Moore's law. [Artificial_intelligence.pdf, p.9]",
       "idk": false,
       "faithful": true,
       "correct": true
@@ -299,7 +299,7 @@
       "type": "cross_lingual",
       "expected": "About 175 billion",
       "rank": null,
-      "answer": "I don't know. [Artificial_intelligence.pdf, p.56] and [Artificial_intelligence.pdf, p.72] mention GPT-3 and provide links to articles about it, but do not specify the number of parameters it has.",
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.56] and [Artificial_intelligence.pdf, p.72] mention GPT-3 and provide a link to its release but do not specify the number of parameters it has.",
       "idk": true,
       "faithful": true,
       "correct": false
@@ -338,8 +338,8 @@
       "question": "ما اسم نظام آي بي إم الذي هزم بطلي برنامج Jeopardy! سنة 2011؟",
       "type": "cross_lingual",
       "expected": "Watson",
-      "rank": null,
-      "answer": "I don't know. The context provided does not contain information about a system from IBM that won on Jeopardy! in 2011. It mentions IBM's Deep Blue winning against the world chess champion, but not a Jeopardy! win.",
+      "rank": 3,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.3] or [Artificial_intelligence.pdf, p.10] contain information about systems defeating Jeopardy! champions, but they do not mention a system from IBM that competed in Jeopardy! in 2011. The information about Watson defeating Jeopardy! champions is found in a different source, not provided in the given context.",
       "idk": true,
       "faithful": false,
       "correct": false
@@ -379,7 +379,7 @@
       "type": "vague",
       "expected": "John McCarthy, Marvin Minsky, Allen Newell and Herbert Simon",
       "rank": null,
-      "answer": "The Dartmouth researchers who were involved in running AI research for decades included Marvin Minsky, John McCarthy, Nathan Rochester, and Claude Shannon. [Artificial_intelligence.pdf, p.68]",
+      "answer": "The Dartmouth researchers who ran AI research for decades included John McCarthy, Marvin Minsky, Nathan Rochester, and Claude Shannon. [Artificial_intelligence.pdf, p.68]",
       "idk": false,
       "faithful": false,
       "correct": false
@@ -389,7 +389,7 @@
       "type": "vague",
       "expected": "هربرت سيمون، سنة 1965",
       "rank": 1,
-      "answer": "هربرت سيمون说过，在20年内，机器将能够完成人类能做的一切工作。[Artificial_intelligenceAR.pdf, p.3]",
+      "answer": "هذا القول لهربرت سيمون، حيث ذكر في السياق أن سيمون قال في عام 1965: «ستكون الآلات قادرة، في غضون عشرين عاما، على القيام بأي عمل يستطيع الإنسان القيام به» [Artificial_intelligenceAR.pdf, p.3]",
       "idk": false,
       "faithful": false,
       "correct": true
@@ -468,9 +468,9 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know. [Artificial_intelligence.pdf, p.25] discusses AlphaGo but does not specify the programming language used for its development.",
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.25] does not specify the programming language used for AlphaGo.",
       "idk": true,
-      "faithful": false
+      "faithful": true
     },
     {
       "question": "How old was Geoffrey Hinton when he received the Nobel Prize?",
@@ -495,7 +495,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.1].",
+      "answer": "I don't know. [Artificial_intelligenceAR.pdf, p.16]",
       "idk": true,
       "faithful": true
     },

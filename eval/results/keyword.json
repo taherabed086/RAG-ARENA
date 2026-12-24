@@ -10,10 +10,10 @@
   },
   "summary": {
     "hit_rate": 0.425,
-    "mrr": 0.36666666666666664,
-    "ms_per_question": 5.118807500002731,
+    "mrr": 0.37083333333333335,
+    "ms_per_question": 5.162949999976263,
     "correct": 0.375,
-    "faithful": 0.78,
+    "faithful": 0.86,
     "idk_unanswerable": 1.0,
     "idk_answerable": 0.6
   },
@@ -33,7 +33,7 @@
       "type": "easy",
       "expected": "جون مكارثي، سنة 1955",
       "rank": 1,
-      "answer": "مصطلح الذكاء الاصطناعي صاغه مصطلحون مكارثي في عام 1955 [Artificial_intelligenceAR.pdf, p.2].",
+      "answer": "جون مكارثي صاغ مصطلح الذكاء الاصطناعي في سنة 1955 [Artificial_intelligenceAR.pdf, p.2]",
       "idk": false,
       "faithful": true,
       "correct": true
@@ -72,8 +72,8 @@
       "question": "ما اسم الحاسوب الذي تغلب على بطل العالم في الشطرنج، وفي أي سنة؟",
       "type": "easy",
       "expected": "ديب بلو، سنة 1997",
-      "rank": 3,
-      "answer": "الحاسوب الذي تغلب على بطل العالم في الشطرنج هو ديب بلو، وحدث ذلك في سنة 1997 [Artificial_intelligenceAR.pdf, p.1].",
+      "rank": 2,
+      "answer": "الحاسوب الذي تغلب على بطل العالم في الشطرنج هو ديب بلو، وحدث ذلك في سنة 1997 [Artificial_intelligenceAR.pdf, p.3].",
       "idk": false,
       "faithful": true,
       "correct": true
@@ -83,7 +83,7 @@
       "type": "easy",
       "expected": "عمر سلطان العلماء",
       "rank": null,
-      "answer": "I don't know.",
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.10].",
       "idk": true,
       "faithful": true,
       "correct": false
@@ -93,7 +93,7 @@
       "type": "easy",
       "expected": "أليكس نت (AlexNet)",
       "rank": 1,
-      "answer": "نموذج \"أليكس نت\" فاز بمسابقة تصنيف الصور سنة 2012 [Artificial_intelligenceAR.pdf, p.3].",
+      "answer": "نموذج إيميج نت لجامعة تورونتو فاز بمسابقة تصنيف الصور سنة 2012 [Artificial_intelligenceAR.pdf, p.3].",
       "idk": false,
       "faithful": true,
       "correct": true
@@ -112,7 +112,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know. [Artificial_intelligenceAR.pdf, p.4]",
+      "answer": "I don't know. The provided context does not contain any information about the number of employees at Company OpenAI.",
       "idk": true,
       "faithful": true
     },
@@ -121,7 +121,7 @@
       "type": "cross_lingual",
       "expected": "78%",
       "rank": null,
-      "answer": "I don't know. [Artificial_intelligenceAR.pdf, p.9]",
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.9].",
       "idk": true,
       "faithful": true,
       "correct": false
@@ -131,9 +131,9 @@
       "type": "cross_lingual",
       "expected": "Bing Chat",
       "rank": 1,
-      "answer": "اسم Copilot Search من مايكروسوفت عند إطلاقه كان Bing Chat [Artificial_intelligence.pdf, p.12].",
+      "answer": "اسم Copilot Search من مايكروسوفت عند إطلاقه كان Bing Chat [Artificial_intelligence.pdf, p.12]",
       "idk": false,
-      "faithful": false,
+      "faithful": true,
       "correct": true
     },
     {
@@ -141,9 +141,9 @@
       "type": "cross_lingual",
       "expected": "Karel Čapek، في مسرحية R.U.R. سنة 1921",
       "rank": null,
-      "answer": "I don't know. The provided context does not contain information about who invented the term \"robot\" or in which work it was coined.",
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.1].",
       "idk": true,
-      "faithful": false,
+      "faithful": true,
       "correct": false
     },
     {
@@ -151,7 +151,7 @@
       "type": "cross_lingual",
       "expected": "Omar Sultan Al Olama",
       "rank": null,
-      "answer": "I don't know.",
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.22]",
       "idk": true,
       "faithful": true,
       "correct": false
@@ -201,10 +201,10 @@
       "type": "vague",
       "expected": "ديميس هاسابيس وجون جمبر",
       "rank": 1,
-      "answer": "جو جمبر ديميس هاسابيس من ديب مايند أخذ نوبل الكيمياء [Artificial_intelligenceAR.pdf, p.4].",
+      "answer": "我没有找到关于谁从Deep Mind获得了化学诺奖的信息，因此无法回答这个问题。[Artificial_intelligenceAR.pdf, p.4]中的信息提到了Deep Mind因AlphaFold的发明而获得诺奖提名，但没有具体提到化学诺奖。因此，根据提供的上下文，我无法给出确切的答案。[Artificial_intelligenceAR.pdf, p.4]",
       "idk": false,
-      "faithful": false,
-      "correct": true
+      "faithful": true,
+      "correct": false
     },
     {
       "question": "How many experts sit on the UN scientific panel on AI?",
@@ -240,7 +240,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.2].",
+      "answer": "I don't know. The provided context does not contain any information about when John McCarthy died.",
       "idk": true,
       "faithful": true
     },
@@ -249,9 +249,9 @@
       "type": "easy",
       "expected": "جون هوبفيلد وجيفري هينتون",
       "rank": 1,
-      "answer": " gevrey هينتون  وجون هوبفيلد فازا بجائزة نوبل في الفيزياء سنة 2024 عن اكتشافاتهما واختراعاتهما التأسيسية التي مكّنت من التعلّm الآلي بالشبكات العصبية الاصطناعية [Artificial_intelligenceAR.pdf, p.4].",
+      "answer": "جيفري هينتون حظي بجائزة نوبل في الفيزياء سنة 2024 عن أعماله في الشبكات العصبية [Artificial_intelligenceAR.pdf, p.4].",
       "idk": false,
-      "faithful": false,
+      "faithful": true,
       "correct": true
     },
     {
@@ -269,7 +269,7 @@
       "type": "easy",
       "expected": "Huang's law, named after Nvidia CEO Jensen Huang",
       "rank": 1,
-      "answer": "The trend called Huang's law, named after Nvidia co-founder and CEO Jensen Huang, refers to the observation that improvements in GPUs have been even faster than the rate described by Moore's law. [Artificial_intelligence.pdf, p.9]",
+      "answer": "The trend called Huang's law, named after Nvidia co-founder and CEO Jen Huang, refers to the observation that improvements in GPUs have been even faster than Moore's law. [Artificial_intelligence.pdf, p.9]",
       "idk": false,
       "faithful": true,
       "correct": true
@@ -339,9 +339,9 @@
       "type": "cross_lingual",
       "expected": "Watson",
       "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.3]. The provided context does not contain information about a system that won on Jeopardy! in 2011.",
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4].",
       "idk": true,
-      "faithful": false,
+      "faithful": true,
       "correct": false
     },
     {
@@ -349,9 +349,9 @@
       "type": "cross_lingual",
       "expected": "Ke Jie",
       "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4]",
+      "answer": "I don't know. The context provided does not contain information about the best Go player who was defeated by AlphaGo in 2017.",
       "idk": true,
-      "faithful": true,
+      "faithful": false,
       "correct": false
     },
     {
@@ -389,7 +389,7 @@
       "type": "vague",
       "expected": "هربرت سيمون، سنة 1965",
       "rank": 1,
-      "answer": "هربرت سيمون说过，在二十年内，机器将能够完成人类能做的一切工作[Artificial_intelligenceAR.pdf, p.3].",
+      "answer": "هذا القول لهربرت سيمون، حيث ذكر في السياق أن سيمون قال: «ستكون الآلات قادرة، في غضون عشرين عاما، على القيام بأي عمل يستطيع الإنسان القيام به» [Artificial_intelligenceAR.pdf, p.3]",
       "idk": false,
       "faithful": false,
       "correct": true
@@ -449,10 +449,10 @@
       "type": "detail",
       "expected": "يناير 2023",
       "rank": 1,
-      "answer": "我没有找到直接回答这个问题的具体年份，但是根据文档内容，可以推断出相关信息。文档提到“2023年，微软宣布将进行一项多年、数十亿美元的投资于开放人工智能（Open AI）”[Artificial_intelligenceAR.pdf, p.4]。因此，答案可能是2023年，但文档中没有明确给出具体日期。\n\n根据文档内容，更准确的答案应为：2023年，微软宣布将进行一项多年、数十亿美元的投资于开放人工智能（Open AI）[Artificial_intelligenceAR.pdf, p.4]。",
+      "answer": "أعلنت مايكروسوفت عن استثمارها متعدد السنوات بمليارات الدولارات في أوبن إيه آي في عام 2023 [Artificial_intelligenceAR.pdf, p.4].",
       "idk": false,
       "faithful": false,
-      "correct": false
+      "correct": true
     },
     {
       "question": "How much did Google pay to acquire DeepMind?",
@@ -486,7 +486,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know. The provided context does not contain any information about Nvidia stock prices.",
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.3].",
       "idk": true,
       "faithful": true
     },
@@ -495,7 +495,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.1].",
+      "answer": "I don't know. [Artificial_intelligenceAR.pdf, p.16]",
       "idk": true,
       "faithful": true
     },
@@ -504,7 +504,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know. [Artificial_intelligence.pdf, p.1] does not provide the number of people working at Google DeepMind.",
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.1]",
       "idk": true,
       "faithful": true
     }

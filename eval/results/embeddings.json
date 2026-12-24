@@ -11,9 +11,9 @@
   "summary": {
     "hit_rate": 0.65,
     "mrr": 0.6208333333333333,
-    "ms_per_question": 10.456172500016692,
+    "ms_per_question": 9.890760000052978,
     "correct": 0.5,
-    "faithful": 0.76,
+    "faithful": 0.78,
     "idk_unanswerable": 1.0,
     "idk_answerable": 0.4
   },
@@ -33,10 +33,10 @@
       "type": "easy",
       "expected": "جون مكارثي، سنة 1955",
       "rank": 1,
-      "answer": "صاغ جون مكارثي مصطلح الذكاء الاصطناعي في عام 1955 [Artificial_intelligenceAR.pdf, p.1].",
+      "answer": "مصطلح الذكاء الاصطناعي أشاعه كاتب الخيال العلمي في سنة 1956 [Artificial_intelligenceAR.pdf, p.19].",
       "idk": false,
-      "faithful": true,
-      "correct": true
+      "faithful": false,
+      "correct": false
     },
     {
       "question": "Which law says that the number of transistors on a chip doubles about every year and a half?",
@@ -63,7 +63,7 @@
       "type": "easy",
       "expected": "1 August 2024",
       "rank": 1,
-      "answer": "On 1 August 2024, the EU Artificial Intelligence Act entered into force, establishing the first comprehensive EU-wide AI regulation. [Artificial_intelligence.pdf, p.23]",
+      "answer": "On 1 August 2024, the EU Artificial Intelligence Act entered into force, establishing the first comprehensive EU-wide AI regulation.[359]",
       "idk": false,
       "faithful": true,
       "correct": true
@@ -73,7 +73,7 @@
       "type": "easy",
       "expected": "ديب بلو، سنة 1997",
       "rank": 1,
-      "answer": "اسم الحاسوب الذي تغلب على بطل العالم في الشطرنج هو آي بي إم، وقد حدث ذلك في سنة 1997 [Artificial_intelligenceAR.pdf, p.3].",
+      "answer": "الحاسوب الذي تغلب على بطل العالم في الشطرنج هو آي بي إم، وأقيمت المباراة في عام 1997 [Artificial_intelligenceAR.pdf, p.3].",
       "idk": false,
       "faithful": true,
       "correct": false
@@ -83,17 +83,17 @@
       "type": "easy",
       "expected": "عمر سلطان العلماء",
       "rank": 1,
-      "answer": "من أول من تولى وزارة الذكاء الاصطناعي في الإمارات هو كمار [Artificial_intelligenceAR.pdf, p.18]",
+      "answer": "أول من تولى وزارة الذكاء الاصطناعي في الإمارات هو عمر سلطان العلماء، وتولاه في أكتوبر 2017 [Artificial_intelligenceAR.pdf, p.18].",
       "idk": false,
-      "faithful": false,
-      "correct": false
+      "faithful": true,
+      "correct": true
     },
     {
       "question": "ما النموذج الذي فاز بمسابقة تصنيف الصور سنة 2012؟",
       "type": "easy",
       "expected": "أليكس نت (AlexNet)",
       "rank": 1,
-      "answer": "نموذج \"أليكس نت\" فاز بمسابقة تصنيف الصور سنة 2012 [Artificial_intelligenceAR.pdf, p.3].",
+      "answer": "نموذج إيميج نت لجامعة تورونتو فاز بمسابقة تصنيف الصور سنة 2012 [Artificial_intelligenceAR.pdf, p.3]",
       "idk": false,
       "faithful": true,
       "correct": true
@@ -121,7 +121,7 @@
       "type": "cross_lingual",
       "expected": "78%",
       "rank": null,
-      "answer": "I don't know.",
+      "answer": "I don't know. The provided context does not contain information about the percentage of Chinese people who believe the benefits of AI products outweigh their drawbacks.",
       "idk": true,
       "faithful": true,
       "correct": false
@@ -130,11 +130,11 @@
       "question": "ماذا كان اسم Copilot Search من مايكروسوفت عند إطلاقه؟",
       "type": "cross_lingual",
       "expected": "Bing Chat",
-      "rank": 2,
-      "answer": "اسم Copilot Search من مايكروسوفت عند إطلاقه كان Bing Chat [Artificial_intelligence.pdf, p.12]",
-      "idk": false,
+      "rank": null,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4].",
+      "idk": true,
       "faithful": true,
-      "correct": true
+      "correct": false
     },
     {
       "question": "من ابتكر كلمة روبوت، وفي أي عمل؟",
@@ -201,9 +201,9 @@
       "type": "vague",
       "expected": "ديميس هاسابيس وجون جمبر",
       "rank": 1,
-      "answer": "«ألفا فولد» نال جائزة نوبل في الكيمياء، ويشير ذلك إلى مطوّري نظام «ألفا فولد»، وليس شخصًا معينًا من ديب مايند. [Artificial_intelligenceAR.pdf, p.4]",
-      "idk": false,
-      "faithful": false,
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4].",
+      "idk": true,
+      "faithful": true,
       "correct": false
     },
     {
@@ -231,7 +231,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know. [Artificial_intelligenceAR.pdf, p.2] mentions that the workshop was held in 1956 and was led by figures such as Marvin Minsky, John McCarthy, and others, but it does not specify the number of attendees.",
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.24] mentions the founding of AI research at a workshop at Dartmouth College in 1956 but does not specify the number of attendees.",
       "idk": true,
       "faithful": true
     },
@@ -249,7 +249,7 @@
       "type": "easy",
       "expected": "جون هوبفيلد وجيفري هينتون",
       "rank": 1,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4].",
+      "answer": "لم يتم ذكر اسم الباحثين الذين فازوا بجائزة نوبل في الفيزياء عن أعمالهما في الشبكات العصبية في هذا السياق. لذلك، الإجابة هي: لا أعرف [Artificial_intelligenceAR.pdf, p.4].",
       "idk": true,
       "faithful": true,
       "correct": false
@@ -338,21 +338,21 @@
       "question": "ما اسم نظام آي بي إم الذي هزم بطلي برنامج Jeopardy! سنة 2011؟",
       "type": "cross_lingual",
       "expected": "Watson",
-      "rank": 3,
-      "answer": "أنا لا أعرف [Artificial_intelligence.pdf, p.10]提供的信息是关于2011年IBM的Watson系统在Jeopardy!节目中获胜的情况，而不是1997年IBM在象棋比赛中获胜的情况。对于2011年Jeopardy!节目获胜的系统名称，上下文中没有给出相关信息。",
-      "idk": true,
+      "rank": 2,
+      "answer": "الإجابة على هذا السؤال هي Watson [Artificial_intelligence.pdf, p.10].",
+      "idk": false,
       "faithful": false,
-      "correct": false
+      "correct": true
     },
     {
       "question": "من هو أفضل لاعب غو في العالم الذي هزمه AlphaGo سنة 2017؟",
       "type": "cross_lingual",
       "expected": "Ke Jie",
-      "rank": null,
-      "answer": "السؤال غير متعلق بالمعلومات المتاحة في الملف، حيث لا يوجد ذكر لأي لاعب غو في العالم في الملف. الملف يتحدث عن فوز AlphaGo على لاعب كوري جنوبي في عام 2016، وليس في 2017. لذا، وفقًا للتعليمات، أقول: \"I don't know\". [Artificial_intelligenceAR.pdf, p.4]",
-      "idk": true,
+      "rank": 3,
+      "answer": "أفضل لاعب غو في العالم الذي هزمه AlphaGo في 2017 هو كي جي جي [Artificial_intelligence.pdf, p.10].",
+      "idk": false,
       "faithful": false,
-      "correct": false
+      "correct": true
     },
     {
       "question": "why did AI crash again in the late 80s?",
@@ -389,10 +389,10 @@
       "type": "vague",
       "expected": "هربرت سيمون، سنة 1965",
       "rank": 1,
-      "answer": "هربرت سيمون说过，在二十年内，机器将能够完成人类能做的任何工作。[Artificial_intelligenceAR.pdf, p.3]",
+      "answer": "هذا القول من مارفن مينسكي، حيث ذكر في السياق أن \"في غضون جيل واحد... ستُحل مشكلة صنع القرار، ورد على انتقادات العالم البريطاني السير ف... غير أنهم لم يدركوا صعوبة بعض المسائل التي واجهتهم\" [Artificial_intelligenceAR.pdf, p.3]. رغم أن السياق لا يذكر العدد الدقيق للسنوات، إلا أن المقصود هو خلال فترة تتراوح تقريباً بين عشرين إلى ثلاثين سنة حسب توقعات مارفن مينسكي.",
       "idk": false,
       "faithful": false,
-      "correct": true
+      "correct": false
     },
     {
       "question": "what brought AI back to life in the early 80s?",
@@ -495,7 +495,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.1].",
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.1], [Artificial_intelligenceAR.pdf, p.16], [Artificial_intelligenceAR.pdf, p.4].",
       "idk": true,
       "faithful": true
     },

@@ -9,13 +9,13 @@
     "llm_model": "qwen2.5:7b"
   },
   "summary": {
-    "hit_rate": 0.5,
-    "mrr": 0.4458333333333333,
-    "ms_per_question": 1.7873724999844853,
-    "correct": 0.4,
+    "hit_rate": 0.525,
+    "mrr": 0.4625,
+    "ms_per_question": 1.7593325000234472,
+    "correct": 0.425,
     "faithful": 0.76,
     "idk_unanswerable": 1.0,
-    "idk_answerable": 0.475
+    "idk_answerable": 0.45
   },
   "questions": [
     {
@@ -33,7 +33,7 @@
       "type": "easy",
       "expected": "جون مكارثي، سنة 1955",
       "rank": 1,
-      "answer": "صاغ مصطلح الذكاء الاصطناعي جون مكارثي في عام 1955 [Artificial_intelligenceAR.pdf, p.2].",
+      "answer": "ジョン・マカローニが「人工知能」という用語を造り、1955年です。\n[Artificial_intelligenceAR.pdf, p.2]",
       "idk": false,
       "faithful": false,
       "correct": true
@@ -73,7 +73,7 @@
       "type": "easy",
       "expected": "ديب بلو، سنة 1997",
       "rank": 1,
-      "answer": "اسم الحاسوب الذي تغلب على بطل العالم في الشطرنج هو آي بي إم [Artificial_intelligenceAR.pdf, p.3], وحدث ذلك في سنة 1997 [Artificial_intelligenceAR.pdf, p.3].",
+      "answer": "الحاسوب الذي تغلب على بطل العالم في الشطرنج هو آي بي إم، وأقيمت المباراة في عام 1997 [Artificial_intelligenceAR.pdf, p.3].",
       "idk": false,
       "faithful": true,
       "correct": false
@@ -82,10 +82,10 @@
       "question": "من أول من تولى وزارة الذكاء الاصطناعي في الإمارات؟",
       "type": "easy",
       "expected": "عمر سلطان العلماء",
-      "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.10].",
-      "idk": true,
-      "faithful": true,
+      "rank": 2,
+      "answer": "أول من تولى وزارة الذكاء الاصطناعي في الإمارات هو عمر سلطان الجريسي [Artificial_intelligenceAR.pdf, p.18].",
+      "idk": false,
+      "faithful": false,
       "correct": false
     },
     {
@@ -93,7 +93,7 @@
       "type": "easy",
       "expected": "أليكس نت (AlexNet)",
       "rank": 1,
-      "answer": "نموذج \"أليكس نت\" فاز بمسابقة تصنيف الصور سنة 2012 [Artificial_intelligenceAR.pdf, p.3].",
+      "answer": "نموذج إيميج نت لجامعة تورونتو فاز بمسابقة تصنيف الصور سنة 2012 [Artificial_intelligenceAR.pdf, p.3].",
       "idk": false,
       "faithful": true,
       "correct": true
@@ -105,14 +105,14 @@
       "rank": null,
       "answer": "I don't know. [Artificial_intelligence.pdf, p.56]",
       "idk": true,
-      "faithful": true
+      "faithful": false
     },
     {
       "question": "كم عدد موظفي شركة OpenAI؟",
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know. The provided context does not contain information about the number of employees at OpenAI.",
+      "answer": "I don't know. [Artificial_intelligenceAR.pdf, p.4] does not provide the number of employees at OpenAI.",
       "idk": true,
       "faithful": true
     },
@@ -130,8 +130,8 @@
       "question": "ماذا كان اسم Copilot Search من مايكروسوفت عند إطلاقه؟",
       "type": "cross_lingual",
       "expected": "Bing Chat",
-      "rank": 1,
-      "answer": "اسم Copilot Search من مايكروسوفت عند إطلاقه كان Bing Chat [Artificial_intelligence.pdf, p.12].",
+      "rank": 2,
+      "answer": "اسم Copilot Search من مايكروسوفت عند إطلاقه كان Bing Chat. [Artificial_intelligence.pdf, p.12]",
       "idk": false,
       "faithful": false,
       "correct": true
@@ -141,7 +141,7 @@
       "type": "cross_lingual",
       "expected": "Karel Čapek، في مسرحية R.U.R. سنة 1921",
       "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.8].",
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4]. The provided context does not contain information about who invented the term \"روبوت\" or in which work.",
       "idk": true,
       "faithful": true,
       "correct": false
@@ -201,9 +201,9 @@
       "type": "vague",
       "expected": "ديميس هاسابيس وجون جمبر",
       "rank": 1,
-      "answer": "我没有找到关于谁从Deep Mind获得诺贝尔化学奖的信息，因此无法给出答案。[Artificial_intelligenceAR.pdf, p.4] 中提到的是Deep Mind开发了AlphaGo，并且与化学奖无关。[Artificial_intelligenceAR.pdf, p.4] 和 [Artificial_intelligenceAR.pdf, p.9] 中讨论的主题与问题无关。因此，根据提供的上下文，我无法回答这个问题。[Artificial_intelligenceAR.pdf, p.4]",
+      "answer": "ألفا فولد من ديب مايند أخذ نوبل الكيمياء [Artificial_intelligenceAR.pdf, p.4]",
       "idk": false,
-      "faithful": true,
+      "faithful": false,
       "correct": false
     },
     {
@@ -240,7 +240,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know. The provided context does not contain any information about when John McCarthy died.",
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.12].",
       "idk": true,
       "faithful": true
     },
@@ -249,10 +249,10 @@
       "type": "easy",
       "expected": "جون هوبفيلد وجيفري هينتون",
       "rank": 1,
-      "answer": "لا يوجد اسم محدد للفائزين بجائزة نوبل في الفيزياء سنة 2024 في السياق المقدم. السياق يشير إلى أن جائزة نوبل في الفيزياء سنة 2024 ستمنح \"لأوكتافا فولد\" و\"جيميناي\" عن تطويرهما نظام ديープ ميند، لكنه لا يذكر اسماء العلماء المحددة. [Artificial_intelligenceAR.pdf, p.4]",
+      "answer": "جيفري هينتون، أحد رواد التعليم العميق، حاز على جائزة نوبل في الفيزياء سنة 2024 عن أعماله في الشبكات العصبية [Artificial_intelligenceAR.pdf, p.4].",
       "idk": false,
-      "faithful": false,
-      "correct": false
+      "faithful": true,
+      "correct": true
     },
     {
       "question": "Which program beat Go champion Lee Sedol in March 2016?",
@@ -269,7 +269,7 @@
       "type": "easy",
       "expected": "Huang's law, named after Nvidia CEO Jensen Huang",
       "rank": 1,
-      "answer": "The trend called Huang's law refers to the faster improvements in GPUs compared to Moore's law. [Artificial_intelligence.pdf, p.9]",
+      "answer": "The trend called Huang's law, named after Nvidia co-founder and CEO Jen Huang, refers to the observed faster improvements in GPUs compared to Moore's law. [Artificial_intelligence.pdf, p.9]",
       "idk": false,
       "faithful": true,
       "correct": true
@@ -339,9 +339,9 @@
       "type": "cross_lingual",
       "expected": "Watson",
       "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.3]. The provided context does not contain information about a system that won on Jeopardy! in 2011.",
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4].",
       "idk": true,
-      "faithful": false,
+      "faithful": true,
       "correct": false
     },
     {
@@ -349,7 +349,7 @@
       "type": "cross_lingual",
       "expected": "Ke Jie",
       "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4]. The context does not provide information about who AlphaGo defeated in 2017.",
+      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.4].",
       "idk": true,
       "faithful": true,
       "correct": false
@@ -388,8 +388,8 @@
       "question": "مين اللي قال إن الآلات بتقدر تسوي أي شغل يسويه الإنسان خلال عشرين سنة؟",
       "type": "vague",
       "expected": "هربرت سيمون، سنة 1965",
-      "rank": 3,
-      "answer": "هربرت سيمون说过，在二十年内，机器将能够做人类能做的一切工作。[Artificial_intelligenceAR.pdf, p.3]",
+      "rank": 1,
+      "answer": "هذا القول لهربرت سيمون، ورد في عام 1965 [Artificial_intelligenceAR.pdf, p.3].",
       "idk": false,
       "faithful": false,
       "correct": true
@@ -399,9 +399,9 @@
       "type": "vague",
       "expected": "The commercial success of expert systems",
       "rank": null,
-      "answer": "I don't know. [Artificial_intelligence.pdf, p.30] and [Artificial_intelligence.pdf, p.50-51] do not contain information about what brought AI back to life in the early 80s.",
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.30] and [Artificial_intelligence.pdf, p.50-51] do not provide information about what brought AI back to life in the early 80s.",
       "idk": true,
-      "faithful": false,
+      "faithful": true,
       "correct": false
     },
     {
@@ -449,7 +449,7 @@
       "type": "detail",
       "expected": "يناير 2023",
       "rank": 1,
-      "answer": "我没有找到直接回答这个问题的具体年份，但是根据文档内容，可以推断出相关信息。文档提到“2023年，微软宣布将进行一项多年、数十亿美元的投资于开放人工智能（Open AI）”。因此，答案可能是2023年，但文档中没有明确给出具体日期。\n\n[Artificial_intelligenceAR.pdf, p.4]",
+      "answer": "[Artificial_intelligenceAR.pdf, p.4]",
       "idk": false,
       "faithful": false,
       "correct": false
@@ -468,7 +468,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know. [Artificial_intelligence.pdf, p.6] does not contain information about the programming language used to write AlphaGo.",
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.6] does not mention AlphaGo or the programming language it was written in.",
       "idk": true,
       "faithful": true
     },
@@ -486,7 +486,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know. The provided context does not contain any information about Nvidia stock prices.",
+      "answer": "I don't know. [Artificial_intelligenceAR.pdf, p.8]",
       "idk": true,
       "faithful": true
     },
@@ -495,7 +495,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know [Artificial_intelligenceAR.pdf, p.16].",
+      "answer": "I don't know. [Artificial_intelligenceAR.pdf, p.1], [Artificial_intelligenceAR.pdf, p.16]",
       "idk": true,
       "faithful": true
     },
@@ -504,7 +504,7 @@
       "type": "unanswerable",
       "expected": "I don't know",
       "rank": null,
-      "answer": "I don't know. [Artificial_intelligence.pdf, p.10] mentions Google DeepMind's models but does not provide information on the number of people working there.",
+      "answer": "I don't know. [Artificial_intelligence.pdf, p.10] discusses some models developed by Google DeepMind but does not provide information on the number of people working there.",
       "idk": true,
       "faithful": false
     }

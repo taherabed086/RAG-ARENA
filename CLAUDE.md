@@ -74,8 +74,9 @@ Data: start with the small files in `data/`, then use a public dataset with read
 - [x] Step 5 — `tokenize` in `retrievers.py` (lowercase, strip Arabic diacritics, `\w+` drops punctuation)
 - [x] Step 5 — `build_bm25` + `retrieve_bm25` (`rank_bm25`, epsilon=0). BM25: 50% hit, MRR 0.45, 40% correct (better than keyword, below embeddings)
 - [x] Step 5 — `rrf_merge` + `retrieve_hybrid` (BM25 + embeddings, 10 candidates each, rrf_k=60). Hybrid is WORSE than embeddings: 60% hit, 40% correct, 68% faithful. Cause: pypdf glues Arabic words (`أكتوبرالإمارات`), so BM25 returns wrong chunks that RRF rewards
-- [ ] Step 5 — fix Arabic PDF extraction first (glued words, wrong order), then re-measure all techniques
+- [x] Step 5 — `load_pdfs` now uses PyMuPDF (pypdf glued Arabic words; long tokens 66 → 6, English unchanged). Re-measured: hybrid 65% hit, MRR 0.58, 50% correct = ties embeddings (65%, 0.62, 50%), not better yet. BM25 53% hit. Embeddings unchanged. BM25 still blind on cross_lingual (1/15)
+- Note: LLM judge noise is about ±8% (keyword faithful moved 78% → 86% with identical retrieval). Trust hit/MRR more than small faithful changes
 - [ ] Step 5 — then `arabic_light_stem` as a separate toggle (strip ال / وال / بال / لل ..., min length), measured on its own
-- Known issues found by eval: cross_lingual retrieval is weak (2/15 hits); pypdf extracts Arabic lines in the wrong word order
+- Known issues found by eval: cross_lingual retrieval is weak (2/15 hits); Arabic PDF text still has some line parts in the wrong order and words glued to digits (`وتولاه2017`, 250 tokens), even with PyMuPDF
 
 Update this checklist as steps are finished.
